@@ -6,7 +6,7 @@ Usa PHP 8.2 o superior con PDO MySQL y sesiones, MySQL 8 o MariaDB 10.6+ y un na
 
 El cliente solo recibe el enlace del formulario. El sitio no crea bases ni tablas.
 
-1. En MAMP inicia Apache y MySQL y crea la base `fullskills` en phpMyAdmin. En cPanel usa el asistente de bases de datos para crear la base y asignar un usuario. Conserva los prefijos de la cuenta.
+1. En MAMP inicia Apache y MySQL y crea la base `formulario_fullskills` en phpMyAdmin. En cPanel usa el asistente de bases de datos para crear la base y asignar un usuario. Conserva los prefijos de la cuenta.
 2. Selecciona la base en phpMyAdmin, abre **Importar**, elige `schema.sql` y pulsa **Importar**. Verifica que existan `records` y `admin`. El SQL conserva las tablas existentes.
 3. En MAMP coloca el proyecto en `/Applications/MAMP/htdocs/formulario_fullskills/`. Copia `config.mamp.php` como `config.php` y ajusta los valores si modificaste los predeterminados. Si ya tienes config.php con los datos correctos, consérvalo.
 4. En cPanel usa HTTPS y una carpeta dedicada. Si es posible, apunta el dominio a la carpeta public y deja el resto fuera de la raíz web. Copia `config.example.php` como `config.php` junto a common.php y completa los datos del hosting. No subas config.php de MAMP, .git, .env ni respaldos. Si actualizas una versión previa elimina el anterior install.php.

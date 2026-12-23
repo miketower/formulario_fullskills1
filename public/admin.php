@@ -50,7 +50,15 @@ $f=$forms[$r['sheet']];
 <h2><?=h($r['point'])?></h2><p><?=h($r['email'])?> · <?=$r['created']?> UTC</p>
 <?php foreach ($f['sections'] as $i=>$s): ?>
 <details><summary><?=($r['sheet']==7?'Colaborador '.($i+1).' · ':'').h($s['title'])?></summary>
-<?php foreach ($s['groups'] as $g): ?>
+<?php
+$groups=$s['groups'];
+if ($r['sheet']!=7 && isset(ROW_LABELS[$i])) {
+    $entries=dynamicRows($i,$groups);
+    // Las competencias anteriores conservan el tipo en el título original.
+    if ($i===8) $entries=array_merge($groups,$entries);
+    $groups=array_filter($entries,fn($g)=>array_intersect_key($data,$g['fields']));
+}
+foreach ($groups as $g): ?>
 <?php if ($g['title']!==''): ?><h3><?=h($g['title'])?></h3><?php endif?>
 <dl class="grid"><?php foreach ($g['fields'] as $k=>$label): ?>
 <div><dt><?=h($label)?></dt><dd><?=h($data[$k]??'—')?></dd></div>

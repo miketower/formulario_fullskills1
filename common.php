@@ -54,6 +54,27 @@ if (!extension_loaded('pdo_mysql') || (!is_file(__DIR__.'/config.php') && !geten
     exit('Servicio temporalmente no disponible. Vuelve a intentarlo.');
 }
 $forms=json_decode(file_get_contents(__DIR__.'/forms.json'),true,512,JSON_THROW_ON_ERROR);
+const ROW_LABELS = [4=>'responsabilidad', 6=>'relación', 8=>'competencia', 9=>'indicador', 13=>'cambio'];
+const COMPETENCE_TYPES = ['Core','Liderazgo','Técnica'];
+
+function dynamicRows(int $section, array $groups): array {
+    // Mantener las coordenadas previas en 5 y 7. En 9 el tipo ya no depende de la fila.
+    $prefix = [4=>'R',6=>'REL',8=>'COMP',9=>'KPI',13=>'CAMBIO'][$section];
+    $template = $groups[0]['fields'];
+    if ($section===8) {
+        $template = ['B'=>'Tipo'] + $template;
+        $groups = [];
+    }
+    $limit = $section===4 ? 100 : 40;
+    for ($n=count($groups)+1; $n<=$limit; $n++) {
+        $fields=[];
+        foreach ($template as $key=>$label) {
+            $fields[$prefix.$n.$key[0]]=$label;
+        }
+        $groups[]=['title'=>sprintf('%02d',$n),'fields'=>$fields];
+    }
+    return $groups;
+}
 function page($title) {
 ?>
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

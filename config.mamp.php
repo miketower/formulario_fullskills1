@@ -3,9 +3,9 @@
 return [
     'host' => '127.0.0.1',
     'port' => 8889,
-    'name' => 'fullskills',
+    'name' => 'formulario_fullskills',
     'user' => 'root',
-    'password' => 'root',
+    'password' => '',
     // Usa una contraseña distinta (12 a 72 bytes). Bórrala tras el primer acceso.
     'initial_admin' => '',
 ];

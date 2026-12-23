@@ -86,3 +86,11 @@ header .wrap{height:70px}
 .meta small{letter-spacing:1px}
 .actions button{padding:12px}
 }
+.allocation{position:sticky;top:8px;z-index:1;background:#231f16;border:1px solid #534226;border-radius:12px;padding:14px 16px}
+.allocation progress{margin:10px 0 0;width:100%;height:6px}
+.allocation output{text-align:right}
+.warning output{color:#ffab95}
+.entry{padding:22px 0;border-bottom:1px solid var(--line)}
+.entry .row{margin-bottom:14px;color:var(--gold)}
+.remove{font-size:12px;padding:7px 10px}
+.add-row{margin-top:20px;color:var(--gold);border-color:#69552c}
