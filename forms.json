@@ -1,0 +1,5222 @@
+[
+ {
+  "name": "Descriptivo Director",
+  "title": "DESCRIPTIVO Y PERFIL DE PUESTO",
+  "sections": [
+   {
+    "title": "1. IDENTIFICACIÓN DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C8": "Nombre del puesto",
+       "F8": "Código del puesto",
+       "C9": "Área",
+       "F9": "Departamento",
+       "C10": "Nivel organizacional",
+       "F10": "Banda",
+       "C11": "Reporta a",
+       "F11": "Puestos que le reportan",
+       "C12": "Reportes directos",
+       "F12": "Reportes indirectos",
+       "C13": "Centro de trabajo",
+       "F13": "Centro de costos",
+       "C14": "Tipo de puesto",
+       "F14": "Jornada y horario",
+       "C15": "Fecha de elaboración",
+       "F15": "Versión del descriptivo",
+       "C16": "Elaboró",
+       "F16": "Revisó / Autorizó"
+      }
+     }
+    ]
+   },
+   {
+    "title": "2. CLASIFICACIÓN DEL NIVEL (automático desde la arquitectura de niveles)",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C20": "Transición de liderazgo",
+       "C21": "Autonomía",
+       "C22": "Complejidad de problemas",
+       "C23": "Alcance del impacto",
+       "C24": "Tramo de control típico"
+      }
+     }
+    ]
+   },
+   {
+    "title": "3. PROPÓSITO DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "B28": "3. PROPÓSITO DEL PUESTO"
+      }
+     }
+    ]
+   },
+   {
+    "title": "4. DIMENSIONES Y MAGNITUDES",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C31": "Presupuesto que administra",
+       "F31": "Valor de activos / inventario bajo su control",
+       "C32": "Ingresos o volumen que impacta",
+       "F32": "Clientes / proveedores clave"
+      }
+     }
+    ]
+   },
+   {
+    "title": "5. RESPONSABILIDADES CLAVE (orientadas a resultados)",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B36": "#",
+       "C36": "Responsabilidad: qué hace + para qué",
+       "F36": "Resultado / entregable",
+       "H36": "% tiempo",
+       "I36": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B37": "#",
+       "C37": "Responsabilidad: qué hace + para qué",
+       "F37": "Resultado / entregable",
+       "H37": "% tiempo",
+       "I37": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B38": "#",
+       "C38": "Responsabilidad: qué hace + para qué",
+       "F38": "Resultado / entregable",
+       "H38": "% tiempo",
+       "I38": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B39": "#",
+       "C39": "Responsabilidad: qué hace + para qué",
+       "F39": "Resultado / entregable",
+       "H39": "% tiempo",
+       "I39": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B40": "#",
+       "C40": "Responsabilidad: qué hace + para qué",
+       "F40": "Resultado / entregable",
+       "H40": "% tiempo",
+       "I40": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B41": "#",
+       "C41": "Responsabilidad: qué hace + para qué",
+       "F41": "Resultado / entregable",
+       "H41": "% tiempo",
+       "I41": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B42": "#",
+       "C42": "Responsabilidad: qué hace + para qué",
+       "F42": "Resultado / entregable",
+       "H42": "% tiempo",
+       "I42": "Frecuencia"
+      }
+     },
+     {
+      "title": "08",
+      "fields": {
+       "B43": "#",
+       "C43": "Responsabilidad: qué hace + para qué",
+       "F43": "Resultado / entregable",
+       "H43": "% tiempo",
+       "I43": "Frecuencia"
+      }
+     },
+     {
+      "title": "09",
+      "fields": {
+       "B44": "#",
+       "C44": "Responsabilidad: qué hace + para qué",
+       "F44": "Resultado / entregable",
+       "H44": "% tiempo",
+       "I44": "Frecuencia"
+      }
+     },
+     {
+      "title": "10",
+      "fields": {
+       "B45": "#",
+       "C45": "Responsabilidad: qué hace + para qué",
+       "F45": "Resultado / entregable",
+       "H45": "% tiempo",
+       "I45": "Frecuencia"
+      }
+     },
+     {
+      "title": "11",
+      "fields": {
+       "B46": "#",
+       "C46": "Responsabilidad: qué hace + para qué",
+       "F46": "Resultado / entregable",
+       "H46": "% tiempo",
+       "I46": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "6. AUTORIDAD Y TOMA DE DECISIONES",
+    "groups": [
+     {
+      "title": "01 · Tipo de decisión · Decide de forma autónoma",
+      "fields": {
+       "C51": "Descripción",
+       "H51": "Límite / alcance"
+      }
+     },
+     {
+      "title": "02 · Tipo de decisión · Propone / recomienda",
+      "fields": {
+       "C52": "Descripción",
+       "H52": "Límite / alcance"
+      }
+     },
+     {
+      "title": "03 · Tipo de decisión · Requiere autorización",
+      "fields": {
+       "C53": "Descripción",
+       "H53": "Límite / alcance"
+      }
+     },
+     {
+      "title": "04 · Tipo de decisión · Límite de autorización de gasto",
+      "fields": {
+       "C54": "Descripción",
+       "H54": "Límite / alcance"
+      }
+     }
+    ]
+   },
+   {
+    "title": "7. RELACIONES DE TRABAJO",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B58": "Tipo",
+       "C58": "Interlocutor",
+       "E58": "Propósito",
+       "H58": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B59": "Tipo",
+       "C59": "Interlocutor",
+       "E59": "Propósito",
+       "H59": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B60": "Tipo",
+       "C60": "Interlocutor",
+       "E60": "Propósito",
+       "H60": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B61": "Tipo",
+       "C61": "Interlocutor",
+       "E61": "Propósito",
+       "H61": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B62": "Tipo",
+       "C62": "Interlocutor",
+       "E62": "Propósito",
+       "H62": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B63": "Tipo",
+       "C63": "Interlocutor",
+       "E63": "Propósito",
+       "H63": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B64": "Tipo",
+       "C64": "Interlocutor",
+       "E64": "Propósito",
+       "H64": "Frecuencia"
+      }
+     },
+     {
+      "title": "08",
+      "fields": {
+       "B65": "Tipo",
+       "C65": "Interlocutor",
+       "E65": "Propósito",
+       "H65": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "8. PERFIL REQUERIDO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C68": "Referencia del nivel",
+       "C69": "Escolaridad mínima",
+       "C70": "Escolaridad deseable",
+       "C71": "Experiencia requerida",
+       "C72": "Certificaciones",
+       "C73": "Idiomas (MCER)",
+       "C74": "Sistemas y herramientas",
+       "C75": "Conocimiento normativo",
+       "C76": "Disponibilidad"
+      }
+     }
+    ]
+   },
+   {
+    "title": "9. COMPETENCIAS REQUERIDAS (dominio 1-5 y conducta esperada para el nivel)",
+    "groups": [
+     {
+      "title": "01 · Tipo · Core",
+      "fields": {
+       "C80": "Competencia",
+       "E80": "Dominio requerido",
+       "F80": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "02 · Tipo · Core",
+      "fields": {
+       "C81": "Competencia",
+       "E81": "Dominio requerido",
+       "F81": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "03 · Tipo · Core",
+      "fields": {
+       "C82": "Competencia",
+       "E82": "Dominio requerido",
+       "F82": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "04 · Tipo · Core",
+      "fields": {
+       "C83": "Competencia",
+       "E83": "Dominio requerido",
+       "F83": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "05 · Tipo · Core",
+      "fields": {
+       "C84": "Competencia",
+       "E84": "Dominio requerido",
+       "F84": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "06 · Tipo · Core",
+      "fields": {
+       "C85": "Competencia",
+       "E85": "Dominio requerido",
+       "F85": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "07 · Tipo · Liderazgo",
+      "fields": {
+       "C86": "Competencia",
+       "E86": "Dominio requerido",
+       "F86": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "08 · Tipo · Liderazgo",
+      "fields": {
+       "C87": "Competencia",
+       "E87": "Dominio requerido",
+       "F87": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "09 · Tipo · Liderazgo",
+      "fields": {
+       "C88": "Competencia",
+       "E88": "Dominio requerido",
+       "F88": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "10 · Tipo · Liderazgo",
+      "fields": {
+       "C89": "Competencia",
+       "E89": "Dominio requerido",
+       "F89": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "11 · Tipo · Liderazgo",
+      "fields": {
+       "C90": "Competencia",
+       "E90": "Dominio requerido",
+       "F90": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "12 · Tipo · Técnica",
+      "fields": {
+       "C91": "Competencia",
+       "E91": "Dominio requerido",
+       "F91": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "13 · Tipo · Técnica",
+      "fields": {
+       "C92": "Competencia",
+       "E92": "Dominio requerido",
+       "F92": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "14 · Tipo · Técnica",
+      "fields": {
+       "C93": "Competencia",
+       "E93": "Dominio requerido",
+       "F93": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "15 · Tipo · Técnica",
+      "fields": {
+       "C94": "Competencia",
+       "E94": "Dominio requerido",
+       "F94": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "16 · Tipo · Técnica",
+      "fields": {
+       "C95": "Competencia",
+       "E95": "Dominio requerido",
+       "F95": "Conducta observable esperada"
+      }
+     }
+    ]
+   },
+   {
+    "title": "10. INDICADORES DE DESEMPEÑO (KPI) Y METAS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "C100": "Clave",
+       "D100": "Indicador (KPI)",
+       "E100": "Definición y fórmula",
+       "F100": "Unidad · Frecuencia",
+       "G100": "Polaridad",
+       "H100": "Meta",
+       "I100": "Peso"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "C101": "Clave",
+       "D101": "Indicador (KPI)",
+       "E101": "Definición y fórmula",
+       "F101": "Unidad · Frecuencia",
+       "G101": "Polaridad",
+       "H101": "Meta",
+       "I101": "Peso"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "C102": "Clave",
+       "D102": "Indicador (KPI)",
+       "E102": "Definición y fórmula",
+       "F102": "Unidad · Frecuencia",
+       "G102": "Polaridad",
+       "H102": "Meta",
+       "I102": "Peso"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "C103": "Clave",
+       "D103": "Indicador (KPI)",
+       "E103": "Definición y fórmula",
+       "F103": "Unidad · Frecuencia",
+       "G103": "Polaridad",
+       "H103": "Meta",
+       "I103": "Peso"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "C104": "Clave",
+       "D104": "Indicador (KPI)",
+       "E104": "Definición y fórmula",
+       "F104": "Unidad · Frecuencia",
+       "G104": "Polaridad",
+       "H104": "Meta",
+       "I104": "Peso"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "C105": "Clave",
+       "D105": "Indicador (KPI)",
+       "E105": "Definición y fórmula",
+       "F105": "Unidad · Frecuencia",
+       "G105": "Polaridad",
+       "H105": "Meta",
+       "I105": "Peso"
+      }
+     }
+    ]
+   },
+   {
+    "title": "11. CONDICIONES DE TRABAJO Y RIESGOS",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C109": "Ambiente de trabajo",
+       "C110": "Riesgos físicos / ergonómicos",
+       "C111": "Riesgo psicosocial (NOM-035-STPS-2018)",
+       "C112": "Equipo de protección personal",
+       "C113": "Esfuerzo físico / mental"
+      }
+     }
+    ]
+   },
+   {
+    "title": "12. PROYECCIÓN, SUCESIÓN Y DESARROLLO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C116": "Puesto de origen típico",
+       "C117": "Siguiente puesto en la ruta",
+       "C118": "Movimientos laterales",
+       "C119": "Criterios para promoción al siguiente nivel",
+       "C120": "Sucesor identificado",
+       "H120": "Preparación"
+      }
+     },
+     {
+      "title": "Modelo 70-20-10",
+      "fields": {
+       "C122": "70 - Experiencia",
+       "H122": "70 - Experiencia · H122",
+       "C123": "20 - Exposición",
+       "H123": "20 - Exposición · H123",
+       "C124": "10 - Formación",
+       "H124": "10 - Formación · H124"
+      }
+     }
+    ]
+   },
+   {
+    "title": "13. VALIDACIÓN",
+    "groups": [
+     {
+      "title": "Ocupante del puesto",
+      "fields": {
+       "B128": "Nombre:",
+       "B129": "Firma:",
+       "B130": "Fecha:"
+      }
+     },
+     {
+      "title": "Jefe inmediato",
+      "fields": {
+       "D128": "Nombre:",
+       "D129": "Firma:",
+       "D130": "Fecha:"
+      }
+     },
+     {
+      "title": "Capital Humano",
+      "fields": {
+       "F128": "Nombre:",
+       "F129": "Firma:",
+       "F130": "Fecha:"
+      }
+     }
+    ]
+   },
+   {
+    "title": "14. CONTROL DE CAMBIOS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B134": "Versión",
+       "C134": "Fecha",
+       "D134": "Descripción del cambio",
+       "H134": "Responsable"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B135": "Versión",
+       "C135": "Fecha",
+       "D135": "Descripción del cambio",
+       "H135": "Responsable"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B136": "Versión",
+       "C136": "Fecha",
+       "D136": "Descripción del cambio",
+       "H136": "Responsable"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Descriptivo Coordinador ",
+  "title": "DESCRIPTIVO Y PERFIL DE PUESTO",
+  "sections": [
+   {
+    "title": "1. IDENTIFICACIÓN DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C8": "Nombre del puesto",
+       "F8": "Código del puesto",
+       "C9": "Área",
+       "F9": "Departamento",
+       "C10": "Nivel organizacional",
+       "F10": "Banda",
+       "C11": "Reporta a",
+       "F11": "Puestos que le reportan",
+       "C12": "Reportes directos",
+       "F12": "Reportes indirectos",
+       "C13": "Centro de trabajo",
+       "F13": "Centro de costos",
+       "C14": "Tipo de puesto",
+       "F14": "Jornada y horario",
+       "C15": "Fecha de elaboración",
+       "F15": "Versión del descriptivo",
+       "C16": "Elaboró",
+       "F16": "Revisó / Autorizó"
+      }
+     }
+    ]
+   },
+   {
+    "title": "2. CLASIFICACIÓN DEL NIVEL (automático desde la arquitectura de niveles)",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C20": "Transición de liderazgo",
+       "C21": "Autonomía",
+       "C22": "Complejidad de problemas",
+       "C23": "Alcance del impacto",
+       "C24": "Tramo de control típico"
+      }
+     }
+    ]
+   },
+   {
+    "title": "3. PROPÓSITO DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "B28": "3. PROPÓSITO DEL PUESTO"
+      }
+     }
+    ]
+   },
+   {
+    "title": "4. DIMENSIONES Y MAGNITUDES",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C31": "Presupuesto que administra",
+       "F31": "Valor de activos / inventario bajo su control",
+       "C32": "Ingresos o volumen que impacta",
+       "F32": "Clientes / proveedores clave"
+      }
+     }
+    ]
+   },
+   {
+    "title": "5. RESPONSABILIDADES CLAVE (orientadas a resultados)",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B36": "#",
+       "C36": "Responsabilidad: qué hace + para qué",
+       "F36": "Resultado / entregable",
+       "H36": "% tiempo",
+       "I36": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B37": "#",
+       "C37": "Responsabilidad: qué hace + para qué",
+       "F37": "Resultado / entregable",
+       "H37": "% tiempo",
+       "I37": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B38": "#",
+       "C38": "Responsabilidad: qué hace + para qué",
+       "F38": "Resultado / entregable",
+       "H38": "% tiempo",
+       "I38": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B39": "#",
+       "C39": "Responsabilidad: qué hace + para qué",
+       "F39": "Resultado / entregable",
+       "H39": "% tiempo",
+       "I39": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B40": "#",
+       "C40": "Responsabilidad: qué hace + para qué",
+       "F40": "Resultado / entregable",
+       "H40": "% tiempo",
+       "I40": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B41": "#",
+       "C41": "Responsabilidad: qué hace + para qué",
+       "F41": "Resultado / entregable",
+       "H41": "% tiempo",
+       "I41": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B42": "#",
+       "C42": "Responsabilidad: qué hace + para qué",
+       "F42": "Resultado / entregable",
+       "H42": "% tiempo",
+       "I42": "Frecuencia"
+      }
+     },
+     {
+      "title": "08",
+      "fields": {
+       "B43": "#",
+       "C43": "Responsabilidad: qué hace + para qué",
+       "F43": "Resultado / entregable",
+       "H43": "% tiempo",
+       "I43": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "6. AUTORIDAD Y TOMA DE DECISIONES",
+    "groups": [
+     {
+      "title": "01 · Tipo de decisión · Decide de forma autónoma",
+      "fields": {
+       "C48": "Descripción",
+       "H48": "Límite / alcance"
+      }
+     },
+     {
+      "title": "02 · Tipo de decisión · Propone / recomienda",
+      "fields": {
+       "C49": "Descripción",
+       "H49": "Límite / alcance"
+      }
+     },
+     {
+      "title": "03 · Tipo de decisión · Requiere autorización",
+      "fields": {
+       "C50": "Descripción",
+       "H50": "Límite / alcance"
+      }
+     },
+     {
+      "title": "04 · Tipo de decisión · Límite de autorización de gasto",
+      "fields": {
+       "C51": "Descripción",
+       "H51": "Límite / alcance"
+      }
+     }
+    ]
+   },
+   {
+    "title": "7. RELACIONES DE TRABAJO",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B55": "Tipo",
+       "C55": "Interlocutor",
+       "E55": "Propósito",
+       "H55": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B56": "Tipo",
+       "C56": "Interlocutor",
+       "E56": "Propósito",
+       "H56": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B57": "Tipo",
+       "C57": "Interlocutor",
+       "E57": "Propósito",
+       "H57": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B58": "Tipo",
+       "C58": "Interlocutor",
+       "E58": "Propósito",
+       "H58": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B59": "Tipo",
+       "C59": "Interlocutor",
+       "E59": "Propósito",
+       "H59": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B60": "Tipo",
+       "C60": "Interlocutor",
+       "E60": "Propósito",
+       "H60": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B61": "Tipo",
+       "C61": "Interlocutor",
+       "E61": "Propósito",
+       "H61": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "8. PERFIL REQUERIDO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C64": "Referencia del nivel",
+       "C65": "Escolaridad mínima",
+       "C66": "Escolaridad deseable",
+       "C67": "Experiencia requerida",
+       "C68": "Certificaciones",
+       "C69": "Idiomas (MCER)",
+       "C70": "Sistemas y herramientas",
+       "C71": "Conocimiento normativo",
+       "C72": "Disponibilidad"
+      }
+     }
+    ]
+   },
+   {
+    "title": "9. COMPETENCIAS REQUERIDAS (dominio 1-5 y conducta esperada para el nivel)",
+    "groups": [
+     {
+      "title": "01 · Tipo · Core",
+      "fields": {
+       "C76": "Competencia",
+       "E76": "Dominio requerido",
+       "F76": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "02 · Tipo · Core",
+      "fields": {
+       "C77": "Competencia",
+       "E77": "Dominio requerido",
+       "F77": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "03 · Tipo · Core",
+      "fields": {
+       "C78": "Competencia",
+       "E78": "Dominio requerido",
+       "F78": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "04 · Tipo · Core",
+      "fields": {
+       "C79": "Competencia",
+       "E79": "Dominio requerido",
+       "F79": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "05 · Tipo · Core",
+      "fields": {
+       "C80": "Competencia",
+       "E80": "Dominio requerido",
+       "F80": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "06 · Tipo · Core",
+      "fields": {
+       "C81": "Competencia",
+       "E81": "Dominio requerido",
+       "F81": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "07 · Tipo · Liderazgo",
+      "fields": {
+       "C82": "Competencia",
+       "E82": "Dominio requerido",
+       "F82": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "08 · Tipo · Liderazgo",
+      "fields": {
+       "C83": "Competencia",
+       "E83": "Dominio requerido",
+       "F83": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "09 · Tipo · Liderazgo",
+      "fields": {
+       "C84": "Competencia",
+       "E84": "Dominio requerido",
+       "F84": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "10 · Tipo · Liderazgo",
+      "fields": {
+       "C85": "Competencia",
+       "E85": "Dominio requerido",
+       "F85": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "11 · Tipo · Liderazgo",
+      "fields": {
+       "C86": "Competencia",
+       "E86": "Dominio requerido",
+       "F86": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "12 · Tipo · Técnica",
+      "fields": {
+       "C87": "Competencia",
+       "E87": "Dominio requerido",
+       "F87": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "13 · Tipo · Técnica",
+      "fields": {
+       "C88": "Competencia",
+       "E88": "Dominio requerido",
+       "F88": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "14 · Tipo · Técnica",
+      "fields": {
+       "C89": "Competencia",
+       "E89": "Dominio requerido",
+       "F89": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "15 · Tipo · Técnica",
+      "fields": {
+       "C90": "Competencia",
+       "E90": "Dominio requerido",
+       "F90": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "16 · Tipo · Técnica",
+      "fields": {
+       "C91": "Competencia",
+       "E91": "Dominio requerido",
+       "F91": "Conducta observable esperada"
+      }
+     }
+    ]
+   },
+   {
+    "title": "10. INDICADORES DE DESEMPEÑO (KPI) Y METAS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "C96": "Clave",
+       "D96": "Indicador (KPI)",
+       "E96": "Definición y fórmula",
+       "F96": "Unidad · Frecuencia",
+       "G96": "Polaridad",
+       "H96": "Meta",
+       "I96": "Peso"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "C97": "Clave",
+       "D97": "Indicador (KPI)",
+       "E97": "Definición y fórmula",
+       "F97": "Unidad · Frecuencia",
+       "G97": "Polaridad",
+       "H97": "Meta",
+       "I97": "Peso"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "C98": "Clave",
+       "D98": "Indicador (KPI)",
+       "E98": "Definición y fórmula",
+       "F98": "Unidad · Frecuencia",
+       "G98": "Polaridad",
+       "H98": "Meta",
+       "I98": "Peso"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "C99": "Clave",
+       "D99": "Indicador (KPI)",
+       "E99": "Definición y fórmula",
+       "F99": "Unidad · Frecuencia",
+       "G99": "Polaridad",
+       "H99": "Meta",
+       "I99": "Peso"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "C100": "Clave",
+       "D100": "Indicador (KPI)",
+       "E100": "Definición y fórmula",
+       "F100": "Unidad · Frecuencia",
+       "G100": "Polaridad",
+       "H100": "Meta",
+       "I100": "Peso"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "C101": "Clave",
+       "D101": "Indicador (KPI)",
+       "E101": "Definición y fórmula",
+       "F101": "Unidad · Frecuencia",
+       "G101": "Polaridad",
+       "H101": "Meta",
+       "I101": "Peso"
+      }
+     }
+    ]
+   },
+   {
+    "title": "11. CONDICIONES DE TRABAJO Y RIESGOS",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C105": "Ambiente de trabajo",
+       "C106": "Riesgos físicos / ergonómicos",
+       "C107": "Riesgo psicosocial (NOM-035-STPS-2018)",
+       "C108": "Equipo de protección personal",
+       "C109": "Esfuerzo físico / mental"
+      }
+     }
+    ]
+   },
+   {
+    "title": "12. PROYECCIÓN, SUCESIÓN Y DESARROLLO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C112": "Puesto de origen típico",
+       "C113": "Siguiente puesto en la ruta",
+       "C114": "Movimientos laterales",
+       "C115": "Criterios para promoción al siguiente nivel",
+       "C116": "Sucesor identificado",
+       "H116": "Preparación"
+      }
+     },
+     {
+      "title": "Modelo 70-20-10",
+      "fields": {
+       "C118": "70 - Experiencia",
+       "H118": "70 - Experiencia · H118",
+       "C119": "20 - Exposición",
+       "H119": "20 - Exposición · H119",
+       "C120": "10 - Formación",
+       "H120": "10 - Formación · H120"
+      }
+     }
+    ]
+   },
+   {
+    "title": "13. VALIDACIÓN",
+    "groups": [
+     {
+      "title": "Ocupante del puesto",
+      "fields": {
+       "B124": "Nombre:",
+       "B125": "Firma:",
+       "B126": "Fecha:"
+      }
+     },
+     {
+      "title": "Jefe inmediato",
+      "fields": {
+       "D124": "Nombre:",
+       "D125": "Firma:",
+       "D126": "Fecha:"
+      }
+     },
+     {
+      "title": "Capital Humano",
+      "fields": {
+       "F124": "Nombre:",
+       "F125": "Firma:",
+       "F126": "Fecha:"
+      }
+     }
+    ]
+   },
+   {
+    "title": "14. CONTROL DE CAMBIOS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B130": "Versión",
+       "C130": "Fecha",
+       "D130": "Descripción del cambio",
+       "H130": "Responsable"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B131": "Versión",
+       "C131": "Fecha",
+       "D131": "Descripción del cambio",
+       "H131": "Responsable"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B132": "Versión",
+       "C132": "Fecha",
+       "D132": "Descripción del cambio",
+       "H132": "Responsable"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Descriptivo Ejecutivo 1",
+  "title": "DESCRIPTIVO Y PERFIL DE PUESTO",
+  "sections": [
+   {
+    "title": "1. IDENTIFICACIÓN DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C8": "Nombre del puesto",
+       "F8": "Código del puesto",
+       "C9": "Área",
+       "F9": "Departamento",
+       "C10": "Nivel organizacional",
+       "F10": "Banda",
+       "C11": "Reporta a",
+       "F11": "Puestos que le reportan",
+       "C12": "Reportes directos",
+       "F12": "Reportes indirectos",
+       "C13": "Centro de trabajo",
+       "F13": "Centro de costos",
+       "C14": "Tipo de puesto",
+       "F14": "Jornada y horario",
+       "C15": "Fecha de elaboración",
+       "F15": "Versión del descriptivo",
+       "C16": "Elaboró",
+       "F16": "Revisó / Autorizó"
+      }
+     }
+    ]
+   },
+   {
+    "title": "2. CLASIFICACIÓN DEL NIVEL (automático desde la arquitectura de niveles)",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C20": "Transición de liderazgo",
+       "C21": "Autonomía",
+       "C22": "Complejidad de problemas",
+       "C23": "Alcance del impacto",
+       "C24": "Tramo de control típico"
+      }
+     }
+    ]
+   },
+   {
+    "title": "3. PROPÓSITO DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "B28": "3. PROPÓSITO DEL PUESTO"
+      }
+     }
+    ]
+   },
+   {
+    "title": "4. DIMENSIONES Y MAGNITUDES",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C31": "Presupuesto que administra",
+       "F31": "Valor de activos / inventario bajo su control",
+       "C32": "Ingresos o volumen que impacta",
+       "F32": "Clientes / proveedores clave"
+      }
+     }
+    ]
+   },
+   {
+    "title": "5. RESPONSABILIDADES CLAVE (orientadas a resultados)",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B36": "#",
+       "C36": "Responsabilidad: qué hace + para qué",
+       "F36": "Resultado / entregable",
+       "H36": "% tiempo",
+       "I36": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B37": "#",
+       "C37": "Responsabilidad: qué hace + para qué",
+       "F37": "Resultado / entregable",
+       "H37": "% tiempo",
+       "I37": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B38": "#",
+       "C38": "Responsabilidad: qué hace + para qué",
+       "F38": "Resultado / entregable",
+       "H38": "% tiempo",
+       "I38": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B39": "#",
+       "C39": "Responsabilidad: qué hace + para qué",
+       "F39": "Resultado / entregable",
+       "H39": "% tiempo",
+       "I39": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B40": "#",
+       "C40": "Responsabilidad: qué hace + para qué",
+       "F40": "Resultado / entregable",
+       "H40": "% tiempo",
+       "I40": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B41": "#",
+       "C41": "Responsabilidad: qué hace + para qué",
+       "F41": "Resultado / entregable",
+       "H41": "% tiempo",
+       "I41": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B42": "#",
+       "C42": "Responsabilidad: qué hace + para qué",
+       "F42": "Resultado / entregable",
+       "H42": "% tiempo",
+       "I42": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "6. AUTORIDAD Y TOMA DE DECISIONES",
+    "groups": [
+     {
+      "title": "01 · Tipo de decisión · Decide de forma autónoma",
+      "fields": {
+       "C47": "Descripción",
+       "H47": "Límite / alcance"
+      }
+     },
+     {
+      "title": "02 · Tipo de decisión · Propone / recomienda",
+      "fields": {
+       "C48": "Descripción",
+       "H48": "Límite / alcance"
+      }
+     },
+     {
+      "title": "03 · Tipo de decisión · Requiere autorización",
+      "fields": {
+       "C49": "Descripción",
+       "H49": "Límite / alcance"
+      }
+     },
+     {
+      "title": "04 · Tipo de decisión · Límite de autorización de gasto",
+      "fields": {
+       "C50": "Descripción",
+       "H50": "Límite / alcance"
+      }
+     }
+    ]
+   },
+   {
+    "title": "7. RELACIONES DE TRABAJO",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B54": "Tipo",
+       "C54": "Interlocutor",
+       "E54": "Propósito",
+       "H54": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B55": "Tipo",
+       "C55": "Interlocutor",
+       "E55": "Propósito",
+       "H55": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B56": "Tipo",
+       "C56": "Interlocutor",
+       "E56": "Propósito",
+       "H56": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B57": "Tipo",
+       "C57": "Interlocutor",
+       "E57": "Propósito",
+       "H57": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B58": "Tipo",
+       "C58": "Interlocutor",
+       "E58": "Propósito",
+       "H58": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B59": "Tipo",
+       "C59": "Interlocutor",
+       "E59": "Propósito",
+       "H59": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B60": "Tipo",
+       "C60": "Interlocutor",
+       "E60": "Propósito",
+       "H60": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "8. PERFIL REQUERIDO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C63": "Referencia del nivel",
+       "C64": "Escolaridad mínima",
+       "C65": "Escolaridad deseable",
+       "C66": "Experiencia requerida",
+       "C67": "Certificaciones",
+       "C68": "Idiomas (MCER)",
+       "C69": "Sistemas y herramientas",
+       "C70": "Conocimiento normativo",
+       "C71": "Disponibilidad"
+      }
+     }
+    ]
+   },
+   {
+    "title": "9. COMPETENCIAS REQUERIDAS (dominio 1-5 y conducta esperada para el nivel)",
+    "groups": [
+     {
+      "title": "01 · Tipo · Core",
+      "fields": {
+       "C75": "Competencia",
+       "E75": "Dominio requerido",
+       "F75": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "02 · Tipo · Core",
+      "fields": {
+       "C76": "Competencia",
+       "E76": "Dominio requerido",
+       "F76": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "03 · Tipo · Core",
+      "fields": {
+       "C77": "Competencia",
+       "E77": "Dominio requerido",
+       "F77": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "04 · Tipo · Core",
+      "fields": {
+       "C78": "Competencia",
+       "E78": "Dominio requerido",
+       "F78": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "05 · Tipo · Core",
+      "fields": {
+       "C79": "Competencia",
+       "E79": "Dominio requerido",
+       "F79": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "06 · Tipo · Core",
+      "fields": {
+       "C80": "Competencia",
+       "E80": "Dominio requerido",
+       "F80": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "07 · Tipo · Liderazgo",
+      "fields": {
+       "C81": "Competencia",
+       "E81": "Dominio requerido",
+       "F81": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "08 · Tipo · Liderazgo",
+      "fields": {
+       "C82": "Competencia",
+       "E82": "Dominio requerido",
+       "F82": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "09 · Tipo · Liderazgo",
+      "fields": {
+       "C83": "Competencia",
+       "E83": "Dominio requerido",
+       "F83": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "10 · Tipo · Liderazgo",
+      "fields": {
+       "C84": "Competencia",
+       "E84": "Dominio requerido",
+       "F84": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "11 · Tipo · Liderazgo",
+      "fields": {
+       "C85": "Competencia",
+       "E85": "Dominio requerido",
+       "F85": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "12 · Tipo · Técnica",
+      "fields": {
+       "C86": "Competencia",
+       "E86": "Dominio requerido",
+       "F86": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "13 · Tipo · Técnica",
+      "fields": {
+       "C87": "Competencia",
+       "E87": "Dominio requerido",
+       "F87": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "14 · Tipo · Técnica",
+      "fields": {
+       "C88": "Competencia",
+       "E88": "Dominio requerido",
+       "F88": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "15 · Tipo · Técnica",
+      "fields": {
+       "C89": "Competencia",
+       "E89": "Dominio requerido",
+       "F89": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "16 · Tipo · Técnica",
+      "fields": {
+       "C90": "Competencia",
+       "E90": "Dominio requerido",
+       "F90": "Conducta observable esperada"
+      }
+     }
+    ]
+   },
+   {
+    "title": "10. INDICADORES DE DESEMPEÑO (KPI) Y METAS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "C95": "Clave",
+       "D95": "Indicador (KPI)",
+       "E95": "Definición y fórmula",
+       "F95": "Unidad · Frecuencia",
+       "G95": "Polaridad",
+       "H95": "Meta",
+       "I95": "Peso"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "C96": "Clave",
+       "D96": "Indicador (KPI)",
+       "E96": "Definición y fórmula",
+       "F96": "Unidad · Frecuencia",
+       "G96": "Polaridad",
+       "H96": "Meta",
+       "I96": "Peso"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "C97": "Clave",
+       "D97": "Indicador (KPI)",
+       "E97": "Definición y fórmula",
+       "F97": "Unidad · Frecuencia",
+       "G97": "Polaridad",
+       "H97": "Meta",
+       "I97": "Peso"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "C98": "Clave",
+       "D98": "Indicador (KPI)",
+       "E98": "Definición y fórmula",
+       "F98": "Unidad · Frecuencia",
+       "G98": "Polaridad",
+       "H98": "Meta",
+       "I98": "Peso"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "C99": "Clave",
+       "D99": "Indicador (KPI)",
+       "E99": "Definición y fórmula",
+       "F99": "Unidad · Frecuencia",
+       "G99": "Polaridad",
+       "H99": "Meta",
+       "I99": "Peso"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "C100": "Clave",
+       "D100": "Indicador (KPI)",
+       "E100": "Definición y fórmula",
+       "F100": "Unidad · Frecuencia",
+       "G100": "Polaridad",
+       "H100": "Meta",
+       "I100": "Peso"
+      }
+     }
+    ]
+   },
+   {
+    "title": "11. CONDICIONES DE TRABAJO Y RIESGOS",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C104": "Ambiente de trabajo",
+       "C105": "Riesgos físicos / ergonómicos",
+       "C106": "Riesgo psicosocial (NOM-035-STPS-2018)",
+       "C107": "Equipo de protección personal",
+       "C108": "Esfuerzo físico / mental"
+      }
+     }
+    ]
+   },
+   {
+    "title": "12. PROYECCIÓN, SUCESIÓN Y DESARROLLO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C111": "Puesto de origen típico",
+       "C112": "Siguiente puesto en la ruta",
+       "C113": "Movimientos laterales",
+       "C114": "Criterios para promoción al siguiente nivel",
+       "C115": "Sucesor identificado",
+       "H115": "Preparación"
+      }
+     },
+     {
+      "title": "Modelo 70-20-10",
+      "fields": {
+       "C117": "70 - Experiencia",
+       "H117": "70 - Experiencia · H117",
+       "C118": "20 - Exposición",
+       "H118": "20 - Exposición · H118",
+       "C119": "10 - Formación",
+       "H119": "10 - Formación · H119"
+      }
+     }
+    ]
+   },
+   {
+    "title": "13. VALIDACIÓN",
+    "groups": [
+     {
+      "title": "Ocupante del puesto",
+      "fields": {
+       "B123": "Nombre:",
+       "B124": "Firma:",
+       "B125": "Fecha:"
+      }
+     },
+     {
+      "title": "Jefe inmediato",
+      "fields": {
+       "D123": "Nombre:",
+       "D124": "Firma:",
+       "D125": "Fecha:"
+      }
+     },
+     {
+      "title": "Capital Humano",
+      "fields": {
+       "F123": "Nombre:",
+       "F124": "Firma:",
+       "F125": "Fecha:"
+      }
+     }
+    ]
+   },
+   {
+    "title": "14. CONTROL DE CAMBIOS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B129": "Versión",
+       "C129": "Fecha",
+       "D129": "Descripción del cambio",
+       "H129": "Responsable"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B130": "Versión",
+       "C130": "Fecha",
+       "D130": "Descripción del cambio",
+       "H130": "Responsable"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B131": "Versión",
+       "C131": "Fecha",
+       "D131": "Descripción del cambio",
+       "H131": "Responsable"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Descriptivo Ejecutivo 2",
+  "title": "DESCRIPTIVO Y PERFIL DE PUESTO",
+  "sections": [
+   {
+    "title": "1. IDENTIFICACIÓN DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C8": "Nombre del puesto",
+       "F8": "Código del puesto",
+       "C9": "Área",
+       "F9": "Departamento",
+       "C10": "Nivel organizacional",
+       "F10": "Banda",
+       "C11": "Reporta a",
+       "F11": "Puestos que le reportan",
+       "C12": "Reportes directos",
+       "F12": "Reportes indirectos",
+       "C13": "Centro de trabajo",
+       "F13": "Centro de costos",
+       "C14": "Tipo de puesto",
+       "F14": "Jornada y horario",
+       "C15": "Fecha de elaboración",
+       "F15": "Versión del descriptivo",
+       "C16": "Elaboró",
+       "F16": "Revisó / Autorizó"
+      }
+     }
+    ]
+   },
+   {
+    "title": "2. CLASIFICACIÓN DEL NIVEL (automático desde la arquitectura de niveles)",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C20": "Transición de liderazgo",
+       "C21": "Autonomía",
+       "C22": "Complejidad de problemas",
+       "C23": "Alcance del impacto",
+       "C24": "Tramo de control típico"
+      }
+     }
+    ]
+   },
+   {
+    "title": "3. PROPÓSITO DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "B28": "3. PROPÓSITO DEL PUESTO"
+      }
+     }
+    ]
+   },
+   {
+    "title": "4. DIMENSIONES Y MAGNITUDES",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C31": "Presupuesto que administra",
+       "F31": "Valor de activos / inventario bajo su control",
+       "C32": "Ingresos o volumen que impacta",
+       "F32": "Clientes / proveedores clave"
+      }
+     }
+    ]
+   },
+   {
+    "title": "5. RESPONSABILIDADES CLAVE (orientadas a resultados)",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B36": "#",
+       "C36": "Responsabilidad: qué hace + para qué",
+       "F36": "Resultado / entregable",
+       "H36": "% tiempo",
+       "I36": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B37": "#",
+       "C37": "Responsabilidad: qué hace + para qué",
+       "F37": "Resultado / entregable",
+       "H37": "% tiempo",
+       "I37": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B38": "#",
+       "C38": "Responsabilidad: qué hace + para qué",
+       "F38": "Resultado / entregable",
+       "H38": "% tiempo",
+       "I38": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B39": "#",
+       "C39": "Responsabilidad: qué hace + para qué",
+       "F39": "Resultado / entregable",
+       "H39": "% tiempo",
+       "I39": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B40": "#",
+       "C40": "Responsabilidad: qué hace + para qué",
+       "F40": "Resultado / entregable",
+       "H40": "% tiempo",
+       "I40": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B41": "#",
+       "C41": "Responsabilidad: qué hace + para qué",
+       "F41": "Resultado / entregable",
+       "H41": "% tiempo",
+       "I41": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B42": "#",
+       "C42": "Responsabilidad: qué hace + para qué",
+       "F42": "Resultado / entregable",
+       "H42": "% tiempo",
+       "I42": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "6. AUTORIDAD Y TOMA DE DECISIONES",
+    "groups": [
+     {
+      "title": "01 · Tipo de decisión · Decide de forma autónoma",
+      "fields": {
+       "C47": "Descripción",
+       "H47": "Límite / alcance"
+      }
+     },
+     {
+      "title": "02 · Tipo de decisión · Propone / recomienda",
+      "fields": {
+       "C48": "Descripción",
+       "H48": "Límite / alcance"
+      }
+     },
+     {
+      "title": "03 · Tipo de decisión · Requiere autorización",
+      "fields": {
+       "C49": "Descripción",
+       "H49": "Límite / alcance"
+      }
+     },
+     {
+      "title": "04 · Tipo de decisión · Límite de autorización de gasto",
+      "fields": {
+       "C50": "Descripción",
+       "H50": "Límite / alcance"
+      }
+     }
+    ]
+   },
+   {
+    "title": "7. RELACIONES DE TRABAJO",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B54": "Tipo",
+       "C54": "Interlocutor",
+       "E54": "Propósito",
+       "H54": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B55": "Tipo",
+       "C55": "Interlocutor",
+       "E55": "Propósito",
+       "H55": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B56": "Tipo",
+       "C56": "Interlocutor",
+       "E56": "Propósito",
+       "H56": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B57": "Tipo",
+       "C57": "Interlocutor",
+       "E57": "Propósito",
+       "H57": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B58": "Tipo",
+       "C58": "Interlocutor",
+       "E58": "Propósito",
+       "H58": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B59": "Tipo",
+       "C59": "Interlocutor",
+       "E59": "Propósito",
+       "H59": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B60": "Tipo",
+       "C60": "Interlocutor",
+       "E60": "Propósito",
+       "H60": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "8. PERFIL REQUERIDO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C63": "Referencia del nivel",
+       "C64": "Escolaridad mínima",
+       "C65": "Escolaridad deseable",
+       "C66": "Experiencia requerida",
+       "C67": "Certificaciones",
+       "C68": "Idiomas (MCER)",
+       "C69": "Sistemas y herramientas",
+       "C70": "Conocimiento normativo",
+       "C71": "Disponibilidad"
+      }
+     }
+    ]
+   },
+   {
+    "title": "9. COMPETENCIAS REQUERIDAS (dominio 1-5 y conducta esperada para el nivel)",
+    "groups": [
+     {
+      "title": "01 · Tipo · Core",
+      "fields": {
+       "C75": "Competencia",
+       "E75": "Dominio requerido",
+       "F75": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "02 · Tipo · Core",
+      "fields": {
+       "C76": "Competencia",
+       "E76": "Dominio requerido",
+       "F76": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "03 · Tipo · Core",
+      "fields": {
+       "C77": "Competencia",
+       "E77": "Dominio requerido",
+       "F77": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "04 · Tipo · Core",
+      "fields": {
+       "C78": "Competencia",
+       "E78": "Dominio requerido",
+       "F78": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "05 · Tipo · Core",
+      "fields": {
+       "C79": "Competencia",
+       "E79": "Dominio requerido",
+       "F79": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "06 · Tipo · Core",
+      "fields": {
+       "C80": "Competencia",
+       "E80": "Dominio requerido",
+       "F80": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "07 · Tipo · Liderazgo",
+      "fields": {
+       "C81": "Competencia",
+       "E81": "Dominio requerido",
+       "F81": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "08 · Tipo · Liderazgo",
+      "fields": {
+       "C82": "Competencia",
+       "E82": "Dominio requerido",
+       "F82": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "09 · Tipo · Liderazgo",
+      "fields": {
+       "C83": "Competencia",
+       "E83": "Dominio requerido",
+       "F83": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "10 · Tipo · Liderazgo",
+      "fields": {
+       "C84": "Competencia",
+       "E84": "Dominio requerido",
+       "F84": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "11 · Tipo · Liderazgo",
+      "fields": {
+       "C85": "Competencia",
+       "E85": "Dominio requerido",
+       "F85": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "12 · Tipo · Técnica",
+      "fields": {
+       "C86": "Competencia",
+       "E86": "Dominio requerido",
+       "F86": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "13 · Tipo · Técnica",
+      "fields": {
+       "C87": "Competencia",
+       "E87": "Dominio requerido",
+       "F87": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "14 · Tipo · Técnica",
+      "fields": {
+       "C88": "Competencia",
+       "E88": "Dominio requerido",
+       "F88": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "15 · Tipo · Técnica",
+      "fields": {
+       "C89": "Competencia",
+       "E89": "Dominio requerido",
+       "F89": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "16 · Tipo · Técnica",
+      "fields": {
+       "C90": "Competencia",
+       "E90": "Dominio requerido",
+       "F90": "Conducta observable esperada"
+      }
+     }
+    ]
+   },
+   {
+    "title": "10. INDICADORES DE DESEMPEÑO (KPI) Y METAS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "C95": "Clave",
+       "D95": "Indicador (KPI)",
+       "E95": "Definición y fórmula",
+       "F95": "Unidad · Frecuencia",
+       "G95": "Polaridad",
+       "H95": "Meta",
+       "I95": "Peso"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "C96": "Clave",
+       "D96": "Indicador (KPI)",
+       "E96": "Definición y fórmula",
+       "F96": "Unidad · Frecuencia",
+       "G96": "Polaridad",
+       "H96": "Meta",
+       "I96": "Peso"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "C97": "Clave",
+       "D97": "Indicador (KPI)",
+       "E97": "Definición y fórmula",
+       "F97": "Unidad · Frecuencia",
+       "G97": "Polaridad",
+       "H97": "Meta",
+       "I97": "Peso"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "C98": "Clave",
+       "D98": "Indicador (KPI)",
+       "E98": "Definición y fórmula",
+       "F98": "Unidad · Frecuencia",
+       "G98": "Polaridad",
+       "H98": "Meta",
+       "I98": "Peso"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "C99": "Clave",
+       "D99": "Indicador (KPI)",
+       "E99": "Definición y fórmula",
+       "F99": "Unidad · Frecuencia",
+       "G99": "Polaridad",
+       "H99": "Meta",
+       "I99": "Peso"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "C100": "Clave",
+       "D100": "Indicador (KPI)",
+       "E100": "Definición y fórmula",
+       "F100": "Unidad · Frecuencia",
+       "G100": "Polaridad",
+       "H100": "Meta",
+       "I100": "Peso"
+      }
+     }
+    ]
+   },
+   {
+    "title": "11. CONDICIONES DE TRABAJO Y RIESGOS",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C104": "Ambiente de trabajo",
+       "C105": "Riesgos físicos / ergonómicos",
+       "C106": "Riesgo psicosocial (NOM-035-STPS-2018)",
+       "C107": "Equipo de protección personal",
+       "C108": "Esfuerzo físico / mental"
+      }
+     }
+    ]
+   },
+   {
+    "title": "12. PROYECCIÓN, SUCESIÓN Y DESARROLLO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C111": "Puesto de origen típico",
+       "C112": "Siguiente puesto en la ruta",
+       "C113": "Movimientos laterales",
+       "C114": "Criterios para promoción al siguiente nivel",
+       "C115": "Sucesor identificado",
+       "H115": "Preparación"
+      }
+     },
+     {
+      "title": "Modelo 70-20-10",
+      "fields": {
+       "C117": "70 - Experiencia",
+       "H117": "70 - Experiencia · H117",
+       "C118": "20 - Exposición",
+       "H118": "20 - Exposición · H118",
+       "C119": "10 - Formación",
+       "H119": "10 - Formación · H119"
+      }
+     }
+    ]
+   },
+   {
+    "title": "13. VALIDACIÓN",
+    "groups": [
+     {
+      "title": "Ocupante del puesto",
+      "fields": {
+       "B123": "Nombre:",
+       "B124": "Firma:",
+       "B125": "Fecha:"
+      }
+     },
+     {
+      "title": "Jefe inmediato",
+      "fields": {
+       "D123": "Nombre:",
+       "D124": "Firma:",
+       "D125": "Fecha:"
+      }
+     },
+     {
+      "title": "Capital Humano",
+      "fields": {
+       "F123": "Nombre:",
+       "F124": "Firma:",
+       "F125": "Fecha:"
+      }
+     }
+    ]
+   },
+   {
+    "title": "14. CONTROL DE CAMBIOS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B129": "Versión",
+       "C129": "Fecha",
+       "D129": "Descripción del cambio",
+       "H129": "Responsable"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B130": "Versión",
+       "C130": "Fecha",
+       "D130": "Descripción del cambio",
+       "H130": "Responsable"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B131": "Versión",
+       "C131": "Fecha",
+       "D131": "Descripción del cambio",
+       "H131": "Responsable"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Descriptivo Ejecutivo 3",
+  "title": "DESCRIPTIVO Y PERFIL DE PUESTO",
+  "sections": [
+   {
+    "title": "1. IDENTIFICACIÓN DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C8": "Nombre del puesto",
+       "F8": "Código del puesto",
+       "C9": "Área",
+       "F9": "Departamento",
+       "C10": "Nivel organizacional",
+       "F10": "Banda",
+       "C11": "Reporta a",
+       "F11": "Puestos que le reportan",
+       "C12": "Reportes directos",
+       "F12": "Reportes indirectos",
+       "C13": "Centro de trabajo",
+       "F13": "Centro de costos",
+       "C14": "Tipo de puesto",
+       "F14": "Jornada y horario",
+       "C15": "Fecha de elaboración",
+       "F15": "Versión del descriptivo",
+       "C16": "Elaboró",
+       "F16": "Revisó / Autorizó"
+      }
+     }
+    ]
+   },
+   {
+    "title": "2. CLASIFICACIÓN DEL NIVEL (automático desde la arquitectura de niveles)",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C20": "Transición de liderazgo",
+       "C21": "Autonomía",
+       "C22": "Complejidad de problemas",
+       "C23": "Alcance del impacto",
+       "C24": "Tramo de control típico"
+      }
+     }
+    ]
+   },
+   {
+    "title": "3. PROPÓSITO DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "B28": "3. PROPÓSITO DEL PUESTO"
+      }
+     }
+    ]
+   },
+   {
+    "title": "4. DIMENSIONES Y MAGNITUDES",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C31": "Presupuesto que administra",
+       "F31": "Valor de activos / inventario bajo su control",
+       "C32": "Ingresos o volumen que impacta",
+       "F32": "Clientes / proveedores clave"
+      }
+     }
+    ]
+   },
+   {
+    "title": "5. RESPONSABILIDADES CLAVE (orientadas a resultados)",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B36": "#",
+       "C36": "Responsabilidad: qué hace + para qué",
+       "F36": "Resultado / entregable",
+       "H36": "% tiempo",
+       "I36": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B37": "#",
+       "C37": "Responsabilidad: qué hace + para qué",
+       "F37": "Resultado / entregable",
+       "H37": "% tiempo",
+       "I37": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B38": "#",
+       "C38": "Responsabilidad: qué hace + para qué",
+       "F38": "Resultado / entregable",
+       "H38": "% tiempo",
+       "I38": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B39": "#",
+       "C39": "Responsabilidad: qué hace + para qué",
+       "F39": "Resultado / entregable",
+       "H39": "% tiempo",
+       "I39": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B40": "#",
+       "C40": "Responsabilidad: qué hace + para qué",
+       "F40": "Resultado / entregable",
+       "H40": "% tiempo",
+       "I40": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B41": "#",
+       "C41": "Responsabilidad: qué hace + para qué",
+       "F41": "Resultado / entregable",
+       "H41": "% tiempo",
+       "I41": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B42": "#",
+       "C42": "Responsabilidad: qué hace + para qué",
+       "F42": "Resultado / entregable",
+       "H42": "% tiempo",
+       "I42": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "6. AUTORIDAD Y TOMA DE DECISIONES",
+    "groups": [
+     {
+      "title": "01 · Tipo de decisión · Decide de forma autónoma",
+      "fields": {
+       "C47": "Descripción",
+       "H47": "Límite / alcance"
+      }
+     },
+     {
+      "title": "02 · Tipo de decisión · Propone / recomienda",
+      "fields": {
+       "C48": "Descripción",
+       "H48": "Límite / alcance"
+      }
+     },
+     {
+      "title": "03 · Tipo de decisión · Requiere autorización",
+      "fields": {
+       "C49": "Descripción",
+       "H49": "Límite / alcance"
+      }
+     },
+     {
+      "title": "04 · Tipo de decisión · Límite de autorización de gasto",
+      "fields": {
+       "C50": "Descripción",
+       "H50": "Límite / alcance"
+      }
+     }
+    ]
+   },
+   {
+    "title": "7. RELACIONES DE TRABAJO",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B54": "Tipo",
+       "C54": "Interlocutor",
+       "E54": "Propósito",
+       "H54": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B55": "Tipo",
+       "C55": "Interlocutor",
+       "E55": "Propósito",
+       "H55": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B56": "Tipo",
+       "C56": "Interlocutor",
+       "E56": "Propósito",
+       "H56": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B57": "Tipo",
+       "C57": "Interlocutor",
+       "E57": "Propósito",
+       "H57": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B58": "Tipo",
+       "C58": "Interlocutor",
+       "E58": "Propósito",
+       "H58": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B59": "Tipo",
+       "C59": "Interlocutor",
+       "E59": "Propósito",
+       "H59": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B60": "Tipo",
+       "C60": "Interlocutor",
+       "E60": "Propósito",
+       "H60": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "8. PERFIL REQUERIDO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C63": "Referencia del nivel",
+       "C64": "Escolaridad mínima",
+       "C65": "Escolaridad deseable",
+       "C66": "Experiencia requerida",
+       "C67": "Certificaciones",
+       "C68": "Idiomas (MCER)",
+       "C69": "Sistemas y herramientas",
+       "C70": "Conocimiento normativo",
+       "C71": "Disponibilidad"
+      }
+     }
+    ]
+   },
+   {
+    "title": "9. COMPETENCIAS REQUERIDAS (dominio 1-5 y conducta esperada para el nivel)",
+    "groups": [
+     {
+      "title": "01 · Tipo · Core",
+      "fields": {
+       "C75": "Competencia",
+       "E75": "Dominio requerido",
+       "F75": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "02 · Tipo · Core",
+      "fields": {
+       "C76": "Competencia",
+       "E76": "Dominio requerido",
+       "F76": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "03 · Tipo · Core",
+      "fields": {
+       "C77": "Competencia",
+       "E77": "Dominio requerido",
+       "F77": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "04 · Tipo · Core",
+      "fields": {
+       "C78": "Competencia",
+       "E78": "Dominio requerido",
+       "F78": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "05 · Tipo · Core",
+      "fields": {
+       "C79": "Competencia",
+       "E79": "Dominio requerido",
+       "F79": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "06 · Tipo · Core",
+      "fields": {
+       "C80": "Competencia",
+       "E80": "Dominio requerido",
+       "F80": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "07 · Tipo · Liderazgo",
+      "fields": {
+       "C81": "Competencia",
+       "E81": "Dominio requerido",
+       "F81": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "08 · Tipo · Liderazgo",
+      "fields": {
+       "C82": "Competencia",
+       "E82": "Dominio requerido",
+       "F82": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "09 · Tipo · Liderazgo",
+      "fields": {
+       "C83": "Competencia",
+       "E83": "Dominio requerido",
+       "F83": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "10 · Tipo · Liderazgo",
+      "fields": {
+       "C84": "Competencia",
+       "E84": "Dominio requerido",
+       "F84": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "11 · Tipo · Liderazgo",
+      "fields": {
+       "C85": "Competencia",
+       "E85": "Dominio requerido",
+       "F85": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "12 · Tipo · Técnica",
+      "fields": {
+       "C86": "Competencia",
+       "E86": "Dominio requerido",
+       "F86": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "13 · Tipo · Técnica",
+      "fields": {
+       "C87": "Competencia",
+       "E87": "Dominio requerido",
+       "F87": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "14 · Tipo · Técnica",
+      "fields": {
+       "C88": "Competencia",
+       "E88": "Dominio requerido",
+       "F88": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "15 · Tipo · Técnica",
+      "fields": {
+       "C89": "Competencia",
+       "E89": "Dominio requerido",
+       "F89": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "16 · Tipo · Técnica",
+      "fields": {
+       "C90": "Competencia",
+       "E90": "Dominio requerido",
+       "F90": "Conducta observable esperada"
+      }
+     }
+    ]
+   },
+   {
+    "title": "10. INDICADORES DE DESEMPEÑO (KPI) Y METAS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "C95": "Clave",
+       "D95": "Indicador (KPI)",
+       "E95": "Definición y fórmula",
+       "F95": "Unidad · Frecuencia",
+       "G95": "Polaridad",
+       "H95": "Meta",
+       "I95": "Peso"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "C96": "Clave",
+       "D96": "Indicador (KPI)",
+       "E96": "Definición y fórmula",
+       "F96": "Unidad · Frecuencia",
+       "G96": "Polaridad",
+       "H96": "Meta",
+       "I96": "Peso"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "C97": "Clave",
+       "D97": "Indicador (KPI)",
+       "E97": "Definición y fórmula",
+       "F97": "Unidad · Frecuencia",
+       "G97": "Polaridad",
+       "H97": "Meta",
+       "I97": "Peso"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "C98": "Clave",
+       "D98": "Indicador (KPI)",
+       "E98": "Definición y fórmula",
+       "F98": "Unidad · Frecuencia",
+       "G98": "Polaridad",
+       "H98": "Meta",
+       "I98": "Peso"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "C99": "Clave",
+       "D99": "Indicador (KPI)",
+       "E99": "Definición y fórmula",
+       "F99": "Unidad · Frecuencia",
+       "G99": "Polaridad",
+       "H99": "Meta",
+       "I99": "Peso"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "C100": "Clave",
+       "D100": "Indicador (KPI)",
+       "E100": "Definición y fórmula",
+       "F100": "Unidad · Frecuencia",
+       "G100": "Polaridad",
+       "H100": "Meta",
+       "I100": "Peso"
+      }
+     }
+    ]
+   },
+   {
+    "title": "11. CONDICIONES DE TRABAJO Y RIESGOS",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C104": "Ambiente de trabajo",
+       "C105": "Riesgos físicos / ergonómicos",
+       "C106": "Riesgo psicosocial (NOM-035-STPS-2018)",
+       "C107": "Equipo de protección personal",
+       "C108": "Esfuerzo físico / mental"
+      }
+     }
+    ]
+   },
+   {
+    "title": "12. PROYECCIÓN, SUCESIÓN Y DESARROLLO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C111": "Puesto de origen típico",
+       "C112": "Siguiente puesto en la ruta",
+       "C113": "Movimientos laterales",
+       "C114": "Criterios para promoción al siguiente nivel",
+       "C115": "Sucesor identificado",
+       "H115": "Preparación"
+      }
+     },
+     {
+      "title": "Modelo 70-20-10",
+      "fields": {
+       "C117": "70 - Experiencia",
+       "H117": "70 - Experiencia · H117",
+       "C118": "20 - Exposición",
+       "H118": "20 - Exposición · H118",
+       "C119": "10 - Formación",
+       "H119": "10 - Formación · H119"
+      }
+     }
+    ]
+   },
+   {
+    "title": "13. VALIDACIÓN",
+    "groups": [
+     {
+      "title": "Ocupante del puesto",
+      "fields": {
+       "B123": "Nombre:",
+       "B124": "Firma:",
+       "B125": "Fecha:"
+      }
+     },
+     {
+      "title": "Jefe inmediato",
+      "fields": {
+       "D123": "Nombre:",
+       "D124": "Firma:",
+       "D125": "Fecha:"
+      }
+     },
+     {
+      "title": "Capital Humano",
+      "fields": {
+       "F123": "Nombre:",
+       "F124": "Firma:",
+       "F125": "Fecha:"
+      }
+     }
+    ]
+   },
+   {
+    "title": "14. CONTROL DE CAMBIOS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B129": "Versión",
+       "C129": "Fecha",
+       "D129": "Descripción del cambio",
+       "H129": "Responsable"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B130": "Versión",
+       "C130": "Fecha",
+       "D130": "Descripción del cambio",
+       "H130": "Responsable"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B131": "Versión",
+       "C131": "Fecha",
+       "D131": "Descripción del cambio",
+       "H131": "Responsable"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Descriptivo Ejecutivo 4",
+  "title": "DESCRIPTIVO Y PERFIL DE PUESTO",
+  "sections": [
+   {
+    "title": "1. IDENTIFICACIÓN DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C8": "Nombre del puesto",
+       "F8": "Código del puesto",
+       "C9": "Área",
+       "F9": "Departamento",
+       "C10": "Nivel organizacional",
+       "F10": "Banda",
+       "C11": "Reporta a",
+       "F11": "Puestos que le reportan",
+       "C12": "Reportes directos",
+       "F12": "Reportes indirectos",
+       "C13": "Centro de trabajo",
+       "F13": "Centro de costos",
+       "C14": "Tipo de puesto",
+       "F14": "Jornada y horario",
+       "C15": "Fecha de elaboración",
+       "F15": "Versión del descriptivo",
+       "C16": "Elaboró",
+       "F16": "Revisó / Autorizó"
+      }
+     }
+    ]
+   },
+   {
+    "title": "2. CLASIFICACIÓN DEL NIVEL (automático desde la arquitectura de niveles)",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C20": "Transición de liderazgo",
+       "C21": "Autonomía",
+       "C22": "Complejidad de problemas",
+       "C23": "Alcance del impacto",
+       "C24": "Tramo de control típico"
+      }
+     }
+    ]
+   },
+   {
+    "title": "3. PROPÓSITO DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "B28": "3. PROPÓSITO DEL PUESTO"
+      }
+     }
+    ]
+   },
+   {
+    "title": "4. DIMENSIONES Y MAGNITUDES",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C31": "Presupuesto que administra",
+       "F31": "Valor de activos / inventario bajo su control",
+       "C32": "Ingresos o volumen que impacta",
+       "F32": "Clientes / proveedores clave"
+      }
+     }
+    ]
+   },
+   {
+    "title": "5. RESPONSABILIDADES CLAVE (orientadas a resultados)",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B36": "#",
+       "C36": "Responsabilidad: qué hace + para qué",
+       "F36": "Resultado / entregable",
+       "H36": "% tiempo",
+       "I36": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B37": "#",
+       "C37": "Responsabilidad: qué hace + para qué",
+       "F37": "Resultado / entregable",
+       "H37": "% tiempo",
+       "I37": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B38": "#",
+       "C38": "Responsabilidad: qué hace + para qué",
+       "F38": "Resultado / entregable",
+       "H38": "% tiempo",
+       "I38": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B39": "#",
+       "C39": "Responsabilidad: qué hace + para qué",
+       "F39": "Resultado / entregable",
+       "H39": "% tiempo",
+       "I39": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B40": "#",
+       "C40": "Responsabilidad: qué hace + para qué",
+       "F40": "Resultado / entregable",
+       "H40": "% tiempo",
+       "I40": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B41": "#",
+       "C41": "Responsabilidad: qué hace + para qué",
+       "F41": "Resultado / entregable",
+       "H41": "% tiempo",
+       "I41": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B42": "#",
+       "C42": "Responsabilidad: qué hace + para qué",
+       "F42": "Resultado / entregable",
+       "H42": "% tiempo",
+       "I42": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "6. AUTORIDAD Y TOMA DE DECISIONES",
+    "groups": [
+     {
+      "title": "01 · Tipo de decisión · Decide de forma autónoma",
+      "fields": {
+       "C47": "Descripción",
+       "H47": "Límite / alcance"
+      }
+     },
+     {
+      "title": "02 · Tipo de decisión · Propone / recomienda",
+      "fields": {
+       "C48": "Descripción",
+       "H48": "Límite / alcance"
+      }
+     },
+     {
+      "title": "03 · Tipo de decisión · Requiere autorización",
+      "fields": {
+       "C49": "Descripción",
+       "H49": "Límite / alcance"
+      }
+     },
+     {
+      "title": "04 · Tipo de decisión · Límite de autorización de gasto",
+      "fields": {
+       "C50": "Descripción",
+       "H50": "Límite / alcance"
+      }
+     }
+    ]
+   },
+   {
+    "title": "7. RELACIONES DE TRABAJO",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B54": "Tipo",
+       "C54": "Interlocutor",
+       "E54": "Propósito",
+       "H54": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B55": "Tipo",
+       "C55": "Interlocutor",
+       "E55": "Propósito",
+       "H55": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B56": "Tipo",
+       "C56": "Interlocutor",
+       "E56": "Propósito",
+       "H56": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B57": "Tipo",
+       "C57": "Interlocutor",
+       "E57": "Propósito",
+       "H57": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B58": "Tipo",
+       "C58": "Interlocutor",
+       "E58": "Propósito",
+       "H58": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B59": "Tipo",
+       "C59": "Interlocutor",
+       "E59": "Propósito",
+       "H59": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B60": "Tipo",
+       "C60": "Interlocutor",
+       "E60": "Propósito",
+       "H60": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "8. PERFIL REQUERIDO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C63": "Referencia del nivel",
+       "C64": "Escolaridad mínima",
+       "C65": "Escolaridad deseable",
+       "C66": "Experiencia requerida",
+       "C67": "Certificaciones",
+       "C68": "Idiomas (MCER)",
+       "C69": "Sistemas y herramientas",
+       "C70": "Conocimiento normativo",
+       "C71": "Disponibilidad"
+      }
+     }
+    ]
+   },
+   {
+    "title": "9. COMPETENCIAS REQUERIDAS (dominio 1-5 y conducta esperada para el nivel)",
+    "groups": [
+     {
+      "title": "01 · Tipo · Core",
+      "fields": {
+       "C75": "Competencia",
+       "E75": "Dominio requerido",
+       "F75": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "02 · Tipo · Core",
+      "fields": {
+       "C76": "Competencia",
+       "E76": "Dominio requerido",
+       "F76": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "03 · Tipo · Core",
+      "fields": {
+       "C77": "Competencia",
+       "E77": "Dominio requerido",
+       "F77": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "04 · Tipo · Core",
+      "fields": {
+       "C78": "Competencia",
+       "E78": "Dominio requerido",
+       "F78": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "05 · Tipo · Core",
+      "fields": {
+       "C79": "Competencia",
+       "E79": "Dominio requerido",
+       "F79": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "06 · Tipo · Core",
+      "fields": {
+       "C80": "Competencia",
+       "E80": "Dominio requerido",
+       "F80": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "07 · Tipo · Liderazgo",
+      "fields": {
+       "C81": "Competencia",
+       "E81": "Dominio requerido",
+       "F81": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "08 · Tipo · Liderazgo",
+      "fields": {
+       "C82": "Competencia",
+       "E82": "Dominio requerido",
+       "F82": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "09 · Tipo · Liderazgo",
+      "fields": {
+       "C83": "Competencia",
+       "E83": "Dominio requerido",
+       "F83": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "10 · Tipo · Liderazgo",
+      "fields": {
+       "C84": "Competencia",
+       "E84": "Dominio requerido",
+       "F84": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "11 · Tipo · Liderazgo",
+      "fields": {
+       "C85": "Competencia",
+       "E85": "Dominio requerido",
+       "F85": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "12 · Tipo · Técnica",
+      "fields": {
+       "C86": "Competencia",
+       "E86": "Dominio requerido",
+       "F86": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "13 · Tipo · Técnica",
+      "fields": {
+       "C87": "Competencia",
+       "E87": "Dominio requerido",
+       "F87": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "14 · Tipo · Técnica",
+      "fields": {
+       "C88": "Competencia",
+       "E88": "Dominio requerido",
+       "F88": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "15 · Tipo · Técnica",
+      "fields": {
+       "C89": "Competencia",
+       "E89": "Dominio requerido",
+       "F89": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "16 · Tipo · Técnica",
+      "fields": {
+       "C90": "Competencia",
+       "E90": "Dominio requerido",
+       "F90": "Conducta observable esperada"
+      }
+     }
+    ]
+   },
+   {
+    "title": "10. INDICADORES DE DESEMPEÑO (KPI) Y METAS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "C95": "Clave",
+       "D95": "Indicador (KPI)",
+       "E95": "Definición y fórmula",
+       "F95": "Unidad · Frecuencia",
+       "G95": "Polaridad",
+       "H95": "Meta",
+       "I95": "Peso"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "C96": "Clave",
+       "D96": "Indicador (KPI)",
+       "E96": "Definición y fórmula",
+       "F96": "Unidad · Frecuencia",
+       "G96": "Polaridad",
+       "H96": "Meta",
+       "I96": "Peso"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "C97": "Clave",
+       "D97": "Indicador (KPI)",
+       "E97": "Definición y fórmula",
+       "F97": "Unidad · Frecuencia",
+       "G97": "Polaridad",
+       "H97": "Meta",
+       "I97": "Peso"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "C98": "Clave",
+       "D98": "Indicador (KPI)",
+       "E98": "Definición y fórmula",
+       "F98": "Unidad · Frecuencia",
+       "G98": "Polaridad",
+       "H98": "Meta",
+       "I98": "Peso"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "C99": "Clave",
+       "D99": "Indicador (KPI)",
+       "E99": "Definición y fórmula",
+       "F99": "Unidad · Frecuencia",
+       "G99": "Polaridad",
+       "H99": "Meta",
+       "I99": "Peso"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "C100": "Clave",
+       "D100": "Indicador (KPI)",
+       "E100": "Definición y fórmula",
+       "F100": "Unidad · Frecuencia",
+       "G100": "Polaridad",
+       "H100": "Meta",
+       "I100": "Peso"
+      }
+     }
+    ]
+   },
+   {
+    "title": "11. CONDICIONES DE TRABAJO Y RIESGOS",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C104": "Ambiente de trabajo",
+       "C105": "Riesgos físicos / ergonómicos",
+       "C106": "Riesgo psicosocial (NOM-035-STPS-2018)",
+       "C107": "Equipo de protección personal",
+       "C108": "Esfuerzo físico / mental"
+      }
+     }
+    ]
+   },
+   {
+    "title": "12. PROYECCIÓN, SUCESIÓN Y DESARROLLO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C111": "Puesto de origen típico",
+       "C112": "Siguiente puesto en la ruta",
+       "C113": "Movimientos laterales",
+       "C114": "Criterios para promoción al siguiente nivel",
+       "C115": "Sucesor identificado",
+       "H115": "Preparación"
+      }
+     },
+     {
+      "title": "Modelo 70-20-10",
+      "fields": {
+       "C117": "70 - Experiencia",
+       "H117": "70 - Experiencia · H117",
+       "C118": "20 - Exposición",
+       "H118": "20 - Exposición · H118",
+       "C119": "10 - Formación",
+       "H119": "10 - Formación · H119"
+      }
+     }
+    ]
+   },
+   {
+    "title": "13. VALIDACIÓN",
+    "groups": [
+     {
+      "title": "Ocupante del puesto",
+      "fields": {
+       "B123": "Nombre:",
+       "B124": "Firma:",
+       "B125": "Fecha:"
+      }
+     },
+     {
+      "title": "Jefe inmediato",
+      "fields": {
+       "D123": "Nombre:",
+       "D124": "Firma:",
+       "D125": "Fecha:"
+      }
+     },
+     {
+      "title": "Capital Humano",
+      "fields": {
+       "F123": "Nombre:",
+       "F124": "Firma:",
+       "F125": "Fecha:"
+      }
+     }
+    ]
+   },
+   {
+    "title": "14. CONTROL DE CAMBIOS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B129": "Versión",
+       "C129": "Fecha",
+       "D129": "Descripción del cambio",
+       "H129": "Responsable"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B130": "Versión",
+       "C130": "Fecha",
+       "D130": "Descripción del cambio",
+       "H130": "Responsable"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B131": "Versión",
+       "C131": "Fecha",
+       "D131": "Descripción del cambio",
+       "H131": "Responsable"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Descriptivo Facturación",
+  "title": "DESCRIPTIVO Y PERFIL DE PUESTO",
+  "sections": [
+   {
+    "title": "1. IDENTIFICACIÓN DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C8": "Nombre del puesto",
+       "F8": "Código del puesto",
+       "C9": "Área",
+       "F9": "Departamento",
+       "C10": "Nivel organizacional",
+       "F10": "Banda",
+       "C11": "Reporta a",
+       "F11": "Puestos que le reportan",
+       "C12": "Reportes directos",
+       "F12": "Reportes indirectos",
+       "C13": "Centro de trabajo",
+       "F13": "Centro de costos",
+       "C14": "Tipo de puesto",
+       "F14": "Jornada y horario",
+       "C15": "Fecha de elaboración",
+       "F15": "Versión del descriptivo",
+       "C16": "Elaboró",
+       "F16": "Revisó / Autorizó"
+      }
+     }
+    ]
+   },
+   {
+    "title": "2. CLASIFICACIÓN DEL NIVEL (automático desde la arquitectura de niveles)",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C20": "Transición de liderazgo",
+       "C21": "Autonomía",
+       "C22": "Complejidad de problemas",
+       "C23": "Alcance del impacto",
+       "C24": "Tramo de control típico"
+      }
+     }
+    ]
+   },
+   {
+    "title": "3. PROPÓSITO DEL PUESTO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "B28": "3. PROPÓSITO DEL PUESTO"
+      }
+     }
+    ]
+   },
+   {
+    "title": "4. DIMENSIONES Y MAGNITUDES",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C31": "Presupuesto que administra",
+       "F31": "Valor de activos / inventario bajo su control",
+       "C32": "Ingresos o volumen que impacta",
+       "F32": "Clientes / proveedores clave"
+      }
+     }
+    ]
+   },
+   {
+    "title": "5. RESPONSABILIDADES CLAVE (orientadas a resultados)",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B36": "#",
+       "C36": "Responsabilidad: qué hace + para qué",
+       "F36": "Resultado / entregable",
+       "H36": "% tiempo",
+       "I36": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B37": "#",
+       "C37": "Responsabilidad: qué hace + para qué",
+       "F37": "Resultado / entregable",
+       "H37": "% tiempo",
+       "I37": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B38": "#",
+       "C38": "Responsabilidad: qué hace + para qué",
+       "F38": "Resultado / entregable",
+       "H38": "% tiempo",
+       "I38": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B39": "#",
+       "C39": "Responsabilidad: qué hace + para qué",
+       "F39": "Resultado / entregable",
+       "H39": "% tiempo",
+       "I39": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B40": "#",
+       "C40": "Responsabilidad: qué hace + para qué",
+       "F40": "Resultado / entregable",
+       "H40": "% tiempo",
+       "I40": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B41": "#",
+       "C41": "Responsabilidad: qué hace + para qué",
+       "F41": "Resultado / entregable",
+       "H41": "% tiempo",
+       "I41": "Frecuencia"
+      }
+     },
+     {
+      "title": "07",
+      "fields": {
+       "B42": "#",
+       "C42": "Responsabilidad: qué hace + para qué",
+       "F42": "Resultado / entregable",
+       "H42": "% tiempo",
+       "I42": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "6. AUTORIDAD Y TOMA DE DECISIONES",
+    "groups": [
+     {
+      "title": "01 · Tipo de decisión · Decide de forma autónoma",
+      "fields": {
+       "C47": "Descripción",
+       "H47": "Límite / alcance"
+      }
+     },
+     {
+      "title": "02 · Tipo de decisión · Propone / recomienda",
+      "fields": {
+       "C48": "Descripción",
+       "H48": "Límite / alcance"
+      }
+     },
+     {
+      "title": "03 · Tipo de decisión · Requiere autorización",
+      "fields": {
+       "C49": "Descripción",
+       "H49": "Límite / alcance"
+      }
+     },
+     {
+      "title": "04 · Tipo de decisión · Límite de autorización de gasto",
+      "fields": {
+       "C50": "Descripción",
+       "H50": "Límite / alcance"
+      }
+     }
+    ]
+   },
+   {
+    "title": "7. RELACIONES DE TRABAJO",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B54": "Tipo",
+       "C54": "Interlocutor",
+       "E54": "Propósito",
+       "H54": "Frecuencia"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B55": "Tipo",
+       "C55": "Interlocutor",
+       "E55": "Propósito",
+       "H55": "Frecuencia"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B56": "Tipo",
+       "C56": "Interlocutor",
+       "E56": "Propósito",
+       "H56": "Frecuencia"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "B57": "Tipo",
+       "C57": "Interlocutor",
+       "E57": "Propósito",
+       "H57": "Frecuencia"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "B58": "Tipo",
+       "C58": "Interlocutor",
+       "E58": "Propósito",
+       "H58": "Frecuencia"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "B59": "Tipo",
+       "C59": "Interlocutor",
+       "E59": "Propósito",
+       "H59": "Frecuencia"
+      }
+     }
+    ]
+   },
+   {
+    "title": "8. PERFIL REQUERIDO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C62": "Referencia del nivel",
+       "C63": "Escolaridad mínima",
+       "C64": "Escolaridad deseable",
+       "C65": "Experiencia requerida",
+       "C66": "Certificaciones",
+       "C67": "Idiomas (MCER)",
+       "C68": "Sistemas y herramientas",
+       "C69": "Conocimiento normativo",
+       "C70": "Disponibilidad"
+      }
+     }
+    ]
+   },
+   {
+    "title": "9. COMPETENCIAS REQUERIDAS (dominio 1-5 y conducta esperada para el nivel)",
+    "groups": [
+     {
+      "title": "01 · Tipo · Core",
+      "fields": {
+       "C74": "Competencia",
+       "E74": "Dominio requerido",
+       "F74": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "02 · Tipo · Core",
+      "fields": {
+       "C75": "Competencia",
+       "E75": "Dominio requerido",
+       "F75": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "03 · Tipo · Core",
+      "fields": {
+       "C76": "Competencia",
+       "E76": "Dominio requerido",
+       "F76": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "04 · Tipo · Core",
+      "fields": {
+       "C77": "Competencia",
+       "E77": "Dominio requerido",
+       "F77": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "05 · Tipo · Core",
+      "fields": {
+       "C78": "Competencia",
+       "E78": "Dominio requerido",
+       "F78": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "06 · Tipo · Core",
+      "fields": {
+       "C79": "Competencia",
+       "E79": "Dominio requerido",
+       "F79": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "07 · Tipo · Liderazgo",
+      "fields": {
+       "C80": "Competencia",
+       "E80": "Dominio requerido",
+       "F80": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "08 · Tipo · Liderazgo",
+      "fields": {
+       "C81": "Competencia",
+       "E81": "Dominio requerido",
+       "F81": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "09 · Tipo · Liderazgo",
+      "fields": {
+       "C82": "Competencia",
+       "E82": "Dominio requerido",
+       "F82": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "10 · Tipo · Liderazgo",
+      "fields": {
+       "C83": "Competencia",
+       "E83": "Dominio requerido",
+       "F83": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "11 · Tipo · Liderazgo",
+      "fields": {
+       "C84": "Competencia",
+       "E84": "Dominio requerido",
+       "F84": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "12 · Tipo · Técnica",
+      "fields": {
+       "C85": "Competencia",
+       "E85": "Dominio requerido",
+       "F85": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "13 · Tipo · Técnica",
+      "fields": {
+       "C86": "Competencia",
+       "E86": "Dominio requerido",
+       "F86": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "14 · Tipo · Técnica",
+      "fields": {
+       "C87": "Competencia",
+       "E87": "Dominio requerido",
+       "F87": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "15 · Tipo · Técnica",
+      "fields": {
+       "C88": "Competencia",
+       "E88": "Dominio requerido",
+       "F88": "Conducta observable esperada"
+      }
+     },
+     {
+      "title": "16 · Tipo · Técnica",
+      "fields": {
+       "C89": "Competencia",
+       "E89": "Dominio requerido",
+       "F89": "Conducta observable esperada"
+      }
+     }
+    ]
+   },
+   {
+    "title": "10. INDICADORES DE DESEMPEÑO (KPI) Y METAS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "C94": "Clave",
+       "D94": "Indicador (KPI)",
+       "E94": "Definición y fórmula",
+       "F94": "Unidad · Frecuencia",
+       "G94": "Polaridad",
+       "H94": "Meta",
+       "I94": "Peso"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "C95": "Clave",
+       "D95": "Indicador (KPI)",
+       "E95": "Definición y fórmula",
+       "F95": "Unidad · Frecuencia",
+       "G95": "Polaridad",
+       "H95": "Meta",
+       "I95": "Peso"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "C96": "Clave",
+       "D96": "Indicador (KPI)",
+       "E96": "Definición y fórmula",
+       "F96": "Unidad · Frecuencia",
+       "G96": "Polaridad",
+       "H96": "Meta",
+       "I96": "Peso"
+      }
+     },
+     {
+      "title": "04",
+      "fields": {
+       "C97": "Clave",
+       "D97": "Indicador (KPI)",
+       "E97": "Definición y fórmula",
+       "F97": "Unidad · Frecuencia",
+       "G97": "Polaridad",
+       "H97": "Meta",
+       "I97": "Peso"
+      }
+     },
+     {
+      "title": "05",
+      "fields": {
+       "C98": "Clave",
+       "D98": "Indicador (KPI)",
+       "E98": "Definición y fórmula",
+       "F98": "Unidad · Frecuencia",
+       "G98": "Polaridad",
+       "H98": "Meta",
+       "I98": "Peso"
+      }
+     },
+     {
+      "title": "06",
+      "fields": {
+       "C99": "Clave",
+       "D99": "Indicador (KPI)",
+       "E99": "Definición y fórmula",
+       "F99": "Unidad · Frecuencia",
+       "G99": "Polaridad",
+       "H99": "Meta",
+       "I99": "Peso"
+      }
+     }
+    ]
+   },
+   {
+    "title": "11. CONDICIONES DE TRABAJO Y RIESGOS",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C103": "Ambiente de trabajo",
+       "C104": "Riesgos físicos / ergonómicos",
+       "C105": "Riesgo psicosocial (NOM-035-STPS-2018)",
+       "C106": "Equipo de protección personal",
+       "C107": "Esfuerzo físico / mental"
+      }
+     }
+    ]
+   },
+   {
+    "title": "12. PROYECCIÓN, SUCESIÓN Y DESARROLLO",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C110": "Puesto de origen típico",
+       "C111": "Siguiente puesto en la ruta",
+       "C112": "Movimientos laterales",
+       "C113": "Criterios para promoción al siguiente nivel",
+       "C114": "Sucesor identificado",
+       "H114": "Preparación"
+      }
+     },
+     {
+      "title": "Modelo 70-20-10",
+      "fields": {
+       "C116": "70 - Experiencia",
+       "H116": "70 - Experiencia · H116",
+       "C117": "20 - Exposición",
+       "H117": "20 - Exposición · H117",
+       "C118": "10 - Formación",
+       "H118": "10 - Formación · H118"
+      }
+     }
+    ]
+   },
+   {
+    "title": "13. VALIDACIÓN",
+    "groups": [
+     {
+      "title": "Ocupante del puesto",
+      "fields": {
+       "B122": "Nombre:",
+       "B123": "Firma:",
+       "B124": "Fecha:"
+      }
+     },
+     {
+      "title": "Jefe inmediato",
+      "fields": {
+       "D122": "Nombre:",
+       "D123": "Firma:",
+       "D124": "Fecha:"
+      }
+     },
+     {
+      "title": "Capital Humano",
+      "fields": {
+       "F122": "Nombre:",
+       "F123": "Firma:",
+       "F124": "Fecha:"
+      }
+     }
+    ]
+   },
+   {
+    "title": "14. CONTROL DE CAMBIOS",
+    "groups": [
+     {
+      "title": "01",
+      "fields": {
+       "B128": "Versión",
+       "C128": "Fecha",
+       "D128": "Descripción del cambio",
+       "H128": "Responsable"
+      }
+     },
+     {
+      "title": "02",
+      "fields": {
+       "B129": "Versión",
+       "C129": "Fecha",
+       "D129": "Descripción del cambio",
+       "H129": "Responsable"
+      }
+     },
+     {
+      "title": "03",
+      "fields": {
+       "B130": "Versión",
+       "C130": "Fecha",
+       "D130": "Descripción del cambio",
+       "H130": "Responsable"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Distribución Cartera",
+  "title": "Distribución de cartera Clientes FOR",
+  "sections": [
+   {
+    "title": "1. Distribución Operativa Clientes FOR",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C8": "Nombre del colaborador",
+       "C9": "Cargo",
+       "C10": "Jefe Directo",
+       "C11": "Lider de área ",
+       "C12": "Número de clientes asignados",
+       "C13": "Tamaño promedio de empresas asignados",
+       "C14": "Número de empleados por cliente bajo su responsabilidad",
+       "C15": "Años de antigüedad FOR",
+       "C16": "Incidencias Reportadas por cliente",
+       "C17": "Años antigüedad en cargo "
+      }
+     },
+     {
+      "title": "Cliente 1",
+      "fields": {
+       "E9": "Nombre Clientes actuales asignados",
+       "F9": "Número de empleados",
+       "G9": "Cargo del contacto ",
+       "H9": "Periodo de pago",
+       "I9": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 2",
+      "fields": {
+       "E10": "Nombre Clientes actuales asignados",
+       "F10": "Número de empleados",
+       "G10": "Cargo del contacto ",
+       "H10": "Periodo de pago",
+       "I10": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 3",
+      "fields": {
+       "E11": "Nombre Clientes actuales asignados",
+       "F11": "Número de empleados",
+       "G11": "Cargo del contacto ",
+       "H11": "Periodo de pago",
+       "I11": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 4",
+      "fields": {
+       "E12": "Nombre Clientes actuales asignados",
+       "F12": "Número de empleados",
+       "G12": "Cargo del contacto ",
+       "H12": "Periodo de pago",
+       "I12": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 5",
+      "fields": {
+       "E13": "Nombre Clientes actuales asignados",
+       "F13": "Número de empleados",
+       "G13": "Cargo del contacto ",
+       "H13": "Periodo de pago",
+       "I13": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 6",
+      "fields": {
+       "E14": "Nombre Clientes actuales asignados",
+       "F14": "Número de empleados",
+       "G14": "Cargo del contacto ",
+       "H14": "Periodo de pago",
+       "I14": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 7",
+      "fields": {
+       "E15": "Nombre Clientes actuales asignados",
+       "F15": "Número de empleados",
+       "G15": "Cargo del contacto ",
+       "H15": "Periodo de pago",
+       "I15": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 8",
+      "fields": {
+       "E16": "Nombre Clientes actuales asignados",
+       "F16": "Número de empleados",
+       "G16": "Cargo del contacto ",
+       "H16": "Periodo de pago",
+       "I16": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 9",
+      "fields": {
+       "E17": "Nombre Clientes actuales asignados",
+       "F17": "Número de empleados",
+       "G17": "Cargo del contacto ",
+       "H17": "Periodo de pago",
+       "I17": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 10",
+      "fields": {
+       "E18": "Nombre Clientes actuales asignados",
+       "F18": "Número de empleados",
+       "G18": "Cargo del contacto ",
+       "H18": "Periodo de pago",
+       "I18": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 11",
+      "fields": {
+       "E19": "Nombre Clientes actuales asignados",
+       "F19": "Número de empleados",
+       "G19": "Cargo del contacto ",
+       "H19": "Periodo de pago",
+       "I19": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 12",
+      "fields": {
+       "E20": "Nombre Clientes actuales asignados",
+       "F20": "Número de empleados",
+       "G20": "Cargo del contacto ",
+       "H20": "Periodo de pago",
+       "I20": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 13",
+      "fields": {
+       "E21": "Nombre Clientes actuales asignados",
+       "F21": "Número de empleados",
+       "G21": "Cargo del contacto ",
+       "H21": "Periodo de pago",
+       "I21": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 14",
+      "fields": {
+       "E22": "Nombre Clientes actuales asignados",
+       "F22": "Número de empleados",
+       "G22": "Cargo del contacto ",
+       "H22": "Periodo de pago",
+       "I22": "Importe Dispersado"
+      }
+     }
+    ]
+   },
+   {
+    "title": "1. Distribución Operativa Clientes FOR",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C25": "Nombre del colaborador",
+       "C26": "Cargo",
+       "C27": "Jefe Directo",
+       "C28": "Lider de área ",
+       "C29": "Número de clientes asignados",
+       "C30": "Tamaño promedio de empresas asignados",
+       "C31": "Número de empleados por cliente bajo su responsabilidad",
+       "C32": "Años de antigüedad FOR",
+       "C33": "Incidencias Reportadas por cliente",
+       "C34": "Años antigüedad en cargo "
+      }
+     },
+     {
+      "title": "Cliente 1",
+      "fields": {
+       "E26": "Nombre Clientes actuales asignados",
+       "F26": "Número de empleados",
+       "G26": "Cargo del contacto ",
+       "H26": "Periodo de pago",
+       "I26": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 2",
+      "fields": {
+       "E27": "Nombre Clientes actuales asignados",
+       "F27": "Número de empleados",
+       "G27": "Cargo del contacto ",
+       "H27": "Periodo de pago",
+       "I27": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 3",
+      "fields": {
+       "E28": "Nombre Clientes actuales asignados",
+       "F28": "Número de empleados",
+       "G28": "Cargo del contacto ",
+       "H28": "Periodo de pago",
+       "I28": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 4",
+      "fields": {
+       "E29": "Nombre Clientes actuales asignados",
+       "F29": "Número de empleados",
+       "G29": "Cargo del contacto ",
+       "H29": "Periodo de pago",
+       "I29": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 5",
+      "fields": {
+       "E30": "Nombre Clientes actuales asignados",
+       "F30": "Número de empleados",
+       "G30": "Cargo del contacto ",
+       "H30": "Periodo de pago",
+       "I30": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 6",
+      "fields": {
+       "E31": "Nombre Clientes actuales asignados",
+       "F31": "Número de empleados",
+       "G31": "Cargo del contacto ",
+       "H31": "Periodo de pago",
+       "I31": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 7",
+      "fields": {
+       "E32": "Nombre Clientes actuales asignados",
+       "F32": "Número de empleados",
+       "G32": "Cargo del contacto ",
+       "H32": "Periodo de pago",
+       "I32": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 8",
+      "fields": {
+       "E33": "Nombre Clientes actuales asignados",
+       "F33": "Número de empleados",
+       "G33": "Cargo del contacto ",
+       "H33": "Periodo de pago",
+       "I33": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 9",
+      "fields": {
+       "E34": "Nombre Clientes actuales asignados",
+       "F34": "Número de empleados",
+       "G34": "Cargo del contacto ",
+       "H34": "Periodo de pago",
+       "I34": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 10",
+      "fields": {
+       "E35": "Nombre Clientes actuales asignados",
+       "F35": "Número de empleados",
+       "G35": "Cargo del contacto ",
+       "H35": "Periodo de pago",
+       "I35": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 11",
+      "fields": {
+       "E36": "Nombre Clientes actuales asignados",
+       "F36": "Número de empleados",
+       "G36": "Cargo del contacto ",
+       "H36": "Periodo de pago",
+       "I36": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 12",
+      "fields": {
+       "E37": "Nombre Clientes actuales asignados",
+       "F37": "Número de empleados",
+       "G37": "Cargo del contacto ",
+       "H37": "Periodo de pago",
+       "I37": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 13",
+      "fields": {
+       "E38": "Nombre Clientes actuales asignados",
+       "F38": "Número de empleados",
+       "G38": "Cargo del contacto ",
+       "H38": "Periodo de pago",
+       "I38": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 14",
+      "fields": {
+       "E39": "Nombre Clientes actuales asignados",
+       "F39": "Número de empleados",
+       "G39": "Cargo del contacto ",
+       "H39": "Periodo de pago",
+       "I39": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 15",
+      "fields": {
+       "E40": "Nombre Clientes actuales asignados",
+       "F40": "Número de empleados",
+       "G40": "Cargo del contacto ",
+       "H40": "Periodo de pago",
+       "I40": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 16",
+      "fields": {
+       "E41": "Nombre Clientes actuales asignados",
+       "F41": "Número de empleados",
+       "G41": "Cargo del contacto ",
+       "H41": "Periodo de pago",
+       "I41": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 17",
+      "fields": {
+       "E42": "Nombre Clientes actuales asignados",
+       "F42": "Número de empleados",
+       "G42": "Cargo del contacto ",
+       "H42": "Periodo de pago",
+       "I42": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 18",
+      "fields": {
+       "E43": "Nombre Clientes actuales asignados",
+       "F43": "Número de empleados",
+       "G43": "Cargo del contacto ",
+       "H43": "Periodo de pago",
+       "I43": "Importe Dispersado"
+      }
+     }
+    ]
+   },
+   {
+    "title": "1. Distribución Operativa Clientes FOR",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C46": "Nombre del colaborador",
+       "C47": "Cargo",
+       "C48": "Jefe Directo",
+       "C49": "Lider de área ",
+       "C50": "Número de clientes asignados",
+       "C51": "Tamaño promedio de empresas asignados",
+       "C52": "Número de empleados por cliente bajo su responsabilidad",
+       "C53": "Años de antigüedad FOR",
+       "C54": "Incidencias Reportadas por cliente",
+       "C55": "Años antigüedad en cargo "
+      }
+     },
+     {
+      "title": "Cliente 1",
+      "fields": {
+       "E47": "Nombre Clientes actuales asignados",
+       "F47": "Número de empleados",
+       "G47": "Cargo del contacto ",
+       "H47": "Periodo de pago",
+       "I47": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 2",
+      "fields": {
+       "E48": "Nombre Clientes actuales asignados",
+       "F48": "Número de empleados",
+       "G48": "Cargo del contacto ",
+       "H48": "Periodo de pago",
+       "I48": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 3",
+      "fields": {
+       "E49": "Nombre Clientes actuales asignados",
+       "F49": "Número de empleados",
+       "G49": "Cargo del contacto ",
+       "H49": "Periodo de pago",
+       "I49": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 4",
+      "fields": {
+       "E50": "Nombre Clientes actuales asignados",
+       "F50": "Número de empleados",
+       "G50": "Cargo del contacto ",
+       "H50": "Periodo de pago",
+       "I50": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 5",
+      "fields": {
+       "E51": "Nombre Clientes actuales asignados",
+       "F51": "Número de empleados",
+       "G51": "Cargo del contacto ",
+       "H51": "Periodo de pago",
+       "I51": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 6",
+      "fields": {
+       "E52": "Nombre Clientes actuales asignados",
+       "F52": "Número de empleados",
+       "G52": "Cargo del contacto ",
+       "H52": "Periodo de pago",
+       "I52": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 7",
+      "fields": {
+       "E53": "Nombre Clientes actuales asignados",
+       "F53": "Número de empleados",
+       "G53": "Cargo del contacto ",
+       "H53": "Periodo de pago",
+       "I53": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 8",
+      "fields": {
+       "E54": "Nombre Clientes actuales asignados",
+       "F54": "Número de empleados",
+       "G54": "Cargo del contacto ",
+       "H54": "Periodo de pago",
+       "I54": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 9",
+      "fields": {
+       "E55": "Nombre Clientes actuales asignados",
+       "F55": "Número de empleados",
+       "G55": "Cargo del contacto ",
+       "H55": "Periodo de pago",
+       "I55": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 10",
+      "fields": {
+       "E56": "Nombre Clientes actuales asignados",
+       "F56": "Número de empleados",
+       "G56": "Cargo del contacto ",
+       "H56": "Periodo de pago",
+       "I56": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 11",
+      "fields": {
+       "E57": "Nombre Clientes actuales asignados",
+       "F57": "Número de empleados",
+       "G57": "Cargo del contacto ",
+       "H57": "Periodo de pago",
+       "I57": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 12",
+      "fields": {
+       "E58": "Nombre Clientes actuales asignados",
+       "F58": "Número de empleados",
+       "G58": "Cargo del contacto ",
+       "H58": "Periodo de pago",
+       "I58": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 13",
+      "fields": {
+       "E59": "Nombre Clientes actuales asignados",
+       "F59": "Número de empleados",
+       "G59": "Cargo del contacto ",
+       "H59": "Periodo de pago",
+       "I59": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 14",
+      "fields": {
+       "E60": "Nombre Clientes actuales asignados",
+       "F60": "Número de empleados",
+       "G60": "Cargo del contacto ",
+       "H60": "Periodo de pago",
+       "I60": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 15",
+      "fields": {
+       "E61": "Nombre Clientes actuales asignados",
+       "F61": "Número de empleados",
+       "G61": "Cargo del contacto ",
+       "H61": "Periodo de pago",
+       "I61": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 16",
+      "fields": {
+       "E62": "Nombre Clientes actuales asignados",
+       "F62": "Número de empleados",
+       "G62": "Cargo del contacto ",
+       "H62": "Periodo de pago",
+       "I62": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 17",
+      "fields": {
+       "E63": "Nombre Clientes actuales asignados",
+       "F63": "Número de empleados",
+       "G63": "Cargo del contacto ",
+       "H63": "Periodo de pago",
+       "I63": "Importe Dispersado"
+      }
+     }
+    ]
+   },
+   {
+    "title": "1. Distribución Operativa Clientes FOR",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C66": "Nombre del colaborador",
+       "C67": "Cargo",
+       "C68": "Jefe Directo",
+       "C69": "Lider de área ",
+       "C70": "Número de clientes asignados",
+       "C71": "Tamaño promedio de empresas asignados",
+       "C72": "Número de empleados por cliente bajo su responsabilidad",
+       "C73": "Años de antigüedad FOR",
+       "C74": "Incidencias Reportadas por cliente",
+       "C75": "Años antigüedad en cargo "
+      }
+     },
+     {
+      "title": "Cliente 1",
+      "fields": {
+       "E67": "Nombre Clientes actuales asignados",
+       "F67": "Número de empleados",
+       "G67": "Cargo del contacto ",
+       "H67": "Periodo de pago",
+       "I67": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 2",
+      "fields": {
+       "E68": "Nombre Clientes actuales asignados",
+       "F68": "Número de empleados",
+       "G68": "Cargo del contacto ",
+       "H68": "Periodo de pago",
+       "I68": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 3",
+      "fields": {
+       "E69": "Nombre Clientes actuales asignados",
+       "F69": "Número de empleados",
+       "G69": "Cargo del contacto ",
+       "H69": "Periodo de pago",
+       "I69": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 4",
+      "fields": {
+       "E70": "Nombre Clientes actuales asignados",
+       "F70": "Número de empleados",
+       "G70": "Cargo del contacto ",
+       "H70": "Periodo de pago",
+       "I70": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 5",
+      "fields": {
+       "E71": "Nombre Clientes actuales asignados",
+       "F71": "Número de empleados",
+       "G71": "Cargo del contacto ",
+       "H71": "Periodo de pago",
+       "I71": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 6",
+      "fields": {
+       "E72": "Nombre Clientes actuales asignados",
+       "F72": "Número de empleados",
+       "G72": "Cargo del contacto ",
+       "H72": "Periodo de pago",
+       "I72": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 7",
+      "fields": {
+       "E73": "Nombre Clientes actuales asignados",
+       "F73": "Número de empleados",
+       "G73": "Cargo del contacto ",
+       "H73": "Periodo de pago",
+       "I73": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 8",
+      "fields": {
+       "E74": "Nombre Clientes actuales asignados",
+       "F74": "Número de empleados",
+       "G74": "Cargo del contacto ",
+       "H74": "Periodo de pago",
+       "I74": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 9",
+      "fields": {
+       "E75": "Nombre Clientes actuales asignados",
+       "F75": "Número de empleados",
+       "G75": "Cargo del contacto ",
+       "H75": "Periodo de pago",
+       "I75": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 10",
+      "fields": {
+       "E76": "Nombre Clientes actuales asignados",
+       "F76": "Número de empleados",
+       "G76": "Cargo del contacto ",
+       "H76": "Periodo de pago",
+       "I76": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 11",
+      "fields": {
+       "E77": "Nombre Clientes actuales asignados",
+       "F77": "Número de empleados",
+       "G77": "Cargo del contacto ",
+       "H77": "Periodo de pago",
+       "I77": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 12",
+      "fields": {
+       "E78": "Nombre Clientes actuales asignados",
+       "F78": "Número de empleados",
+       "G78": "Cargo del contacto ",
+       "H78": "Periodo de pago",
+       "I78": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 13",
+      "fields": {
+       "E79": "Nombre Clientes actuales asignados",
+       "F79": "Número de empleados",
+       "G79": "Cargo del contacto ",
+       "H79": "Periodo de pago",
+       "I79": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 14",
+      "fields": {
+       "E80": "Nombre Clientes actuales asignados",
+       "F80": "Número de empleados",
+       "G80": "Cargo del contacto ",
+       "H80": "Periodo de pago",
+       "I80": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 15",
+      "fields": {
+       "E81": "Nombre Clientes actuales asignados",
+       "F81": "Número de empleados",
+       "G81": "Cargo del contacto ",
+       "H81": "Periodo de pago",
+       "I81": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 16",
+      "fields": {
+       "E82": "Nombre Clientes actuales asignados",
+       "F82": "Número de empleados",
+       "G82": "Cargo del contacto ",
+       "H82": "Periodo de pago",
+       "I82": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 17",
+      "fields": {
+       "E83": "Nombre Clientes actuales asignados",
+       "F83": "Número de empleados",
+       "G83": "Cargo del contacto ",
+       "H83": "Periodo de pago",
+       "I83": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 18",
+      "fields": {
+       "E84": "Nombre Clientes actuales asignados",
+       "F84": "Número de empleados",
+       "G84": "Cargo del contacto ",
+       "H84": "Periodo de pago",
+       "I84": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 19",
+      "fields": {
+       "E85": "Nombre Clientes actuales asignados",
+       "F85": "Número de empleados",
+       "G85": "Cargo del contacto ",
+       "H85": "Periodo de pago",
+       "I85": "Importe Dispersado"
+      }
+     }
+    ]
+   },
+   {
+    "title": "1. Distribución Operativa Clientes FOR",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C88": "Nombre del colaborador",
+       "C89": "Cargo",
+       "C90": "Jefe Directo",
+       "C91": "Lider de área ",
+       "C92": "Número de clientes asignados",
+       "C93": "Tamaño promedio de empresas asignados",
+       "C94": "Número de empleados por cliente bajo su responsabilidad",
+       "C95": "Años de antigüedad FOR",
+       "C96": "Incidencias Reportadas por cliente",
+       "C97": "Años antigüedad en cargo "
+      }
+     },
+     {
+      "title": "Cliente 1",
+      "fields": {
+       "E89": "Nombre Clientes actuales asignados",
+       "F89": "Número de empleados",
+       "G89": "Cargo del contacto ",
+       "H89": "Periodo de pago",
+       "I89": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 2",
+      "fields": {
+       "E90": "Nombre Clientes actuales asignados",
+       "F90": "Número de empleados",
+       "G90": "Cargo del contacto ",
+       "H90": "Periodo de pago",
+       "I90": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 3",
+      "fields": {
+       "E91": "Nombre Clientes actuales asignados",
+       "F91": "Número de empleados",
+       "G91": "Cargo del contacto ",
+       "H91": "Periodo de pago",
+       "I91": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 4",
+      "fields": {
+       "E92": "Nombre Clientes actuales asignados",
+       "F92": "Número de empleados",
+       "G92": "Cargo del contacto ",
+       "H92": "Periodo de pago",
+       "I92": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 5",
+      "fields": {
+       "E93": "Nombre Clientes actuales asignados",
+       "F93": "Número de empleados",
+       "G93": "Cargo del contacto ",
+       "H93": "Periodo de pago",
+       "I93": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 6",
+      "fields": {
+       "E94": "Nombre Clientes actuales asignados",
+       "F94": "Número de empleados",
+       "G94": "Cargo del contacto ",
+       "H94": "Periodo de pago",
+       "I94": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 7",
+      "fields": {
+       "E95": "Nombre Clientes actuales asignados",
+       "F95": "Número de empleados",
+       "G95": "Cargo del contacto ",
+       "H95": "Periodo de pago",
+       "I95": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 8",
+      "fields": {
+       "E96": "Nombre Clientes actuales asignados",
+       "F96": "Número de empleados",
+       "G96": "Cargo del contacto ",
+       "H96": "Periodo de pago",
+       "I96": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 9",
+      "fields": {
+       "E97": "Nombre Clientes actuales asignados",
+       "F97": "Número de empleados",
+       "G97": "Cargo del contacto ",
+       "H97": "Periodo de pago",
+       "I97": "Importe Dispersado"
+      }
+     }
+    ]
+   },
+   {
+    "title": "1. Distribución Operativa Clientes FOR",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C100": "Nombre del colaborador",
+       "C101": "Cargo",
+       "C102": "Jefe Directo",
+       "C103": "Lider de área ",
+       "C104": "Número de clientes asignados",
+       "C105": "Tamaño promedio de empresas asignados",
+       "C106": "Número de empleados por cliente bajo su responsabilidad",
+       "C107": "Años de antigüedad FOR",
+       "C108": "Incidencias Reportadas por cliente",
+       "C109": "Años antigüedad en cargo "
+      }
+     },
+     {
+      "title": "Cliente 1",
+      "fields": {
+       "E101": "Nombre Clientes actuales asignados",
+       "F101": "Número de empleados",
+       "G101": "Cargo del contacto ",
+       "H101": "Periodo de pago",
+       "I101": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 2",
+      "fields": {
+       "E102": "Nombre Clientes actuales asignados",
+       "F102": "Número de empleados",
+       "G102": "Cargo del contacto ",
+       "H102": "Periodo de pago",
+       "I102": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 3",
+      "fields": {
+       "E103": "Nombre Clientes actuales asignados",
+       "F103": "Número de empleados",
+       "G103": "Cargo del contacto ",
+       "H103": "Periodo de pago",
+       "I103": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 4",
+      "fields": {
+       "E104": "Nombre Clientes actuales asignados",
+       "F104": "Número de empleados",
+       "G104": "Cargo del contacto ",
+       "H104": "Periodo de pago",
+       "I104": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 5",
+      "fields": {
+       "E105": "Nombre Clientes actuales asignados",
+       "F105": "Número de empleados",
+       "G105": "Cargo del contacto ",
+       "H105": "Periodo de pago",
+       "I105": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 6",
+      "fields": {
+       "E106": "Nombre Clientes actuales asignados",
+       "F106": "Número de empleados",
+       "G106": "Cargo del contacto ",
+       "H106": "Periodo de pago",
+       "I106": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 7",
+      "fields": {
+       "E107": "Nombre Clientes actuales asignados",
+       "F107": "Número de empleados",
+       "G107": "Cargo del contacto ",
+       "H107": "Periodo de pago",
+       "I107": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 8",
+      "fields": {
+       "E108": "Nombre Clientes actuales asignados",
+       "F108": "Número de empleados",
+       "G108": "Cargo del contacto ",
+       "H108": "Periodo de pago",
+       "I108": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 9",
+      "fields": {
+       "E109": "Nombre Clientes actuales asignados",
+       "F109": "Número de empleados",
+       "G109": "Cargo del contacto ",
+       "H109": "Periodo de pago",
+       "I109": "Importe Dispersado"
+      }
+     }
+    ]
+   },
+   {
+    "title": "1. Distribución Operativa Clientes FOR",
+    "groups": [
+     {
+      "title": "",
+      "fields": {
+       "C112": "Nombre del colaborador",
+       "C113": "Cargo",
+       "C114": "Jefe Directo",
+       "C115": "Lider de área ",
+       "C116": "Número de clientes asignados",
+       "C117": "Tamaño promedio de empresas asignados",
+       "C118": "Número de empleados por cliente bajo su responsabilidad",
+       "C119": "Años de antigüedad FOR",
+       "C120": "Incidencias Reportadas por cliente",
+       "C121": "Años antigüedad en cargo "
+      }
+     },
+     {
+      "title": "Cliente 1",
+      "fields": {
+       "E113": "Nombre Clientes actuales asignados",
+       "F113": "Número de empleados",
+       "G113": "Cargo del contacto ",
+       "H113": "Periodo de pago",
+       "I113": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 2",
+      "fields": {
+       "E114": "Nombre Clientes actuales asignados",
+       "F114": "Número de empleados",
+       "G114": "Cargo del contacto ",
+       "H114": "Periodo de pago",
+       "I114": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 3",
+      "fields": {
+       "E115": "Nombre Clientes actuales asignados",
+       "F115": "Número de empleados",
+       "G115": "Cargo del contacto ",
+       "H115": "Periodo de pago",
+       "I115": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 4",
+      "fields": {
+       "E116": "Nombre Clientes actuales asignados",
+       "F116": "Número de empleados",
+       "G116": "Cargo del contacto ",
+       "H116": "Periodo de pago",
+       "I116": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 5",
+      "fields": {
+       "E117": "Nombre Clientes actuales asignados",
+       "F117": "Número de empleados",
+       "G117": "Cargo del contacto ",
+       "H117": "Periodo de pago",
+       "I117": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 6",
+      "fields": {
+       "E118": "Nombre Clientes actuales asignados",
+       "F118": "Número de empleados",
+       "G118": "Cargo del contacto ",
+       "H118": "Periodo de pago",
+       "I118": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 7",
+      "fields": {
+       "E119": "Nombre Clientes actuales asignados",
+       "F119": "Número de empleados",
+       "G119": "Cargo del contacto ",
+       "H119": "Periodo de pago",
+       "I119": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 8",
+      "fields": {
+       "E120": "Nombre Clientes actuales asignados",
+       "F120": "Número de empleados",
+       "G120": "Cargo del contacto ",
+       "H120": "Periodo de pago",
+       "I120": "Importe Dispersado"
+      }
+     },
+     {
+      "title": "Cliente 9",
+      "fields": {
+       "E121": "Nombre Clientes actuales asignados",
+       "F121": "Número de empleados",
+       "G121": "Cargo del contacto ",
+       "H121": "Periodo de pago",
+       "I121": "Importe Dispersado"
+      }
+     }
+    ]
+   }
+  ]
+ }
+]
