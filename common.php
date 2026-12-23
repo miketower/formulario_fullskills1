@@ -6,9 +6,9 @@ set_exception_handler(function(Throwable $e) {
     http_response_code(500);
     exit('Servicio temporalmente no disponible. Vuelve a intentarlo.');
 });
-function connectDB(array $settings, bool $select = true): PDO {
+function connectDB(array $settings): PDO {
     $dsn = "mysql:host={$settings['host']};port={$settings['port']};charset=utf8mb4";
-    if ($select) $dsn .= ";dbname={$settings['name']}";
+    $dsn .= ";dbname={$settings['name']}";
     $pdo = new PDO($dsn, $settings['user'], $settings['password'], [
         PDO::ATTR_EMULATE_PREPARES => false,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
@@ -24,9 +24,6 @@ function db(): PDO {
     if (is_file(__DIR__.'/config.php')) {
         $settings = require __DIR__.'/config.php';
         $pdo = connectDB($settings);
-        if (!empty($settings['initial_admin'])) {
-            initializeDB($pdo, $settings['initial_admin']);
-        }
     } else {
         // Compatibilidad con el entorno de desarrollo en la nube.
         $pdo = connectDB(['host'=>'db','port'=>3306,'name'=>'fullskills',
@@ -35,21 +32,6 @@ function db(): PDO {
     return $pdo;
 }
 
-function initializeDB(PDO $pdo, string $password): void {
-    if (strlen($password)<12 || strlen($password)>72) {
-        exit('La contraseña inicial de administración debe tener entre 12 y 72 bytes.');
-    }
-    try {
-        if ($pdo->query('SELECT id FROM admin WHERE id=1')->fetchColumn()) return;
-    } catch (PDOException $e) {
-        if ($e->getCode() !== '42S02') throw $e;
-    }
-    foreach (explode(';',file_get_contents(__DIR__.'/schema.sql')) as $sql) {
-        if (trim($sql)!=='') $pdo->exec($sql);
-    }
-    $pdo->prepare('INSERT INTO admin (id,hash) VALUES (1,?)')
-        ->execute([password_hash($password,PASSWORD_DEFAULT)]);
-}
 function queryDB($sql, ...$args) {
     $q=db()->prepare($sql);
     $q->execute($args);
@@ -67,18 +49,10 @@ $post=$_SERVER['REQUEST_METHOD']==='POST';
 if ($post && ($token!==($_POST['token']??null))) {
     http_response_code(403); exit('Sesión vencida. Actualiza la página.');
 }
-if (!extension_loaded('pdo_mysql')) exit('Activa pdo_mysql en PHP.');
-if (!is_file(__DIR__.'/config.php') && !getenv('DB_PASSWORD')) {
-    if (str_starts_with(__DIR__, '/Applications/MAMP/htdocs/')
-        && in_array($_SERVER['REMOTE_ADDR'], ['127.0.0.1','::1'], true)
-        && in_array($_SERVER['SERVER_NAME'], ['localhost','127.0.0.1','::1','[::1]'], true)) {
-        require __DIR__.'/install.php';
-        exit;
-    }
+if (!extension_loaded('pdo_mysql') || (!is_file(__DIR__.'/config.php') && !getenv('DB_PASSWORD'))) {
     http_response_code(503);
-    exit('Falta configurar Full Skills. Revisa config.php y las instrucciones de instalación.');
+    exit('Servicio temporalmente no disponible. Vuelve a intentarlo.');
 }
-if (is_file(__DIR__.'/config.php')) db();
 $forms=json_decode(file_get_contents(__DIR__.'/forms.json'),true,512,JSON_THROW_ON_ERROR);
 function page($title) {
 ?>

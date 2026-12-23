@@ -1,5 +1,7 @@
 <?php
 require __DIR__.'/../common.php';
+// Evita que el cliente llene el formulario si la tabla aún no está disponible.
+if (!$post) queryDB('SELECT id FROM records LIMIT 0');
 $id=$_GET['hoja']??'0';
 if (!is_string($id) || !isset($forms[$id])) {http_response_code(404);exit;}
 $form=$forms[$id];

@@ -1,6 +1,15 @@
 <?php
 require __DIR__.'/../common.php';
 $admin=queryDB('SELECT hash,blocked_until > NOW() AS locked FROM admin WHERE id=1')->fetch();
+if (!$admin && is_file(__DIR__.'/../config.php')) {
+    $config = require __DIR__.'/../config.php';
+    $initial = $config['initial_admin'] ?? '';
+    if (is_string($initial) && strlen($initial)>=12 && strlen($initial)<=72) {
+        queryDB('INSERT IGNORE INTO admin (id,hash) VALUES (1,?)',password_hash($initial,PASSWORD_DEFAULT));
+        $admin=queryDB('SELECT hash,blocked_until > NOW() AS locked FROM admin WHERE id=1')->fetch();
+    }
+    unset($config, $initial);
+}
 if ($post && isset($_POST['logout'])) {
     $_SESSION=[];
     session_destroy();

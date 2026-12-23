@@ -2,24 +2,18 @@
 
 Usa PHP 8.2 o superior con PDO MySQL y sesiones, MySQL 8 o MariaDB 10.6+ y un navegador con JavaScript. El formulario incluye las ocho hojas en forms.json. No hace falta instalar Docker, Python ni Excel.
 
-## MAMP en macOS
+## Preparación a cargo del responsable del sitio
 
-1. Coloca el proyecto en `/Applications/MAMP/htdocs/formulario_fullskills/`. El archivo index.php debe estar directamente en esa carpeta.
-2. En MAMP selecciona PHP 8.2 o superior e inicia los servidores.
-3. Abre http://localhost:8888/formulario_fullskills/ en la misma Mac. Sustituye 8888 por el puerto de Apache si lo cambiaste.
-4. La primera vez se muestra el instalador. El puerto MySQL predeterminado es 8889. Deja vacía la contraseña MySQL si sigue siendo root. Elige una contraseña propia de administración y pulsa Instalar Full Skills.
+El cliente solo recibe el enlace del formulario. El sitio no crea bases ni tablas.
 
-El asistente crea config.php, la base fullskills y las tablas. Solo está disponible desde localhost en la ruta anterior. Con otro directorio, usuario o servidor, sigue la configuración manual de abajo y usa 127.0.0.1 como host para respetar el puerto de MAMP. El panel está en http://localhost:8888/formulario_fullskills/public/admin.php.
+1. En MAMP inicia Apache y MySQL y crea la base `fullskills` en phpMyAdmin. En cPanel usa el asistente de bases de datos para crear la base y asignar un usuario. Conserva los prefijos de la cuenta.
+2. Selecciona la base en phpMyAdmin, abre **Importar**, elige `schema.sql` y pulsa **Importar**. Verifica que existan `records` y `admin`. El SQL conserva las tablas existentes.
+3. En MAMP coloca el proyecto en `/Applications/MAMP/htdocs/formulario_fullskills/`. Copia `config.mamp.php` como `config.php` y ajusta los valores si modificaste los predeterminados. Si ya tienes config.php con los datos correctos, consérvalo.
+4. En cPanel usa HTTPS y una carpeta dedicada. Si es posible, apunta el dominio a la carpeta public y deja el resto fuera de la raíz web. Copia `config.example.php` como `config.php` junto a common.php y completa los datos del hosting. No subas config.php de MAMP, .git, .env ni respaldos. Si actualizas una versión previa elimina el anterior install.php.
+5. En config.php define `initial_admin` con una contraseña propia de 12 a 72 bytes, distinta de la de MySQL. Abre Administración e inicia sesión. Luego deja `'initial_admin' => ''`. La contraseña queda guardada como hash. Una cuenta existente conserva su contraseña.
+6. Prueba un envío antes de compartir el enlace. En MAMP abre http://localhost:8888/formulario_fullskills/ y para administración http://localhost:8888/formulario_fullskills/public/admin.php. En producción comparte la URL HTTPS de tu sitio.
 
-## cPanel sin terminal
-
-1. Activa HTTPS y PHP 8.2 o superior con pdo_mysql. Crea una base de datos vacía y un usuario en el Asistente de bases de datos MySQL. Asigna ese usuario a esa base con todos los permisos. Anota los nombres completos con el prefijo de tu cuenta.
-2. En Administrador de archivos extrae el ZIP de distribución en una carpeta dedicada como public_html/formulario_fullskills. También puedes usar la raíz de un dominio vacío. No sobrescribas el .htaccess de un sitio existente. Si lo permite tu hosting, configura la raíz del dominio directamente en la carpeta public del proyecto y deja los demás archivos fuera de la zona pública.
-3. Copia config.example.php como config.php junto a common.php. Edita host (normalmente localhost), port (3306), name, user, password e initial_admin. Esta última es una contraseña nueva de administración de 12 a 72 bytes. Usa una distinta de la de MySQL. En cadenas PHP entre comillas simples escapa los apóstrofos y barras inversas con una barra inversa.
-4. Abre el sitio por HTTPS. La primera visita crea las tablas automáticamente. Entra en Administración y después deja el valor de initial_admin vacío en config.php, como en la plantilla. La contraseña se conserva como hash en la base. Cambiar initial_admin no sustituye una contraseña existente.
-5. No subas config.php de MAMP, .git, .env ni copias de seguridad. Al actualizar conserva el config.php del hosting y respalda la base. Si aparece un error de conexión revisa host, prefijos, permisos y el registro de errores de cPanel.
-
-La sesión administrativa expira tras 30 minutos de inactividad. Cinco fallos consecutivos bloquean el acceso durante cinco minutos.
+Si el sitio está temporalmente fuera de servicio revisa el registro de PHP, la extensión pdo_mysql, config.php y la importación. La sesión administrativa caduca tras 30 minutos de inactividad. Cinco fallos consecutivos bloquean el acceso durante cinco minutos.
 
 ## Uso y comprobación
 
