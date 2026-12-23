@@ -76,9 +76,11 @@ function dynamicRows(int $section, array $groups): array {
     return $groups;
 }
 function page($title) {
+    $jsVersion = hash_file('sha256', __DIR__.'/public/app.js');
+    $cssVersion = hash_file('sha256', __DIR__.'/public/style.css');
 ?>
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title><?=h($title)?> · Full Skills</title><link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script></head>
+<title><?=h($title)?> · Full Skills</title><link rel="stylesheet" href="./style.css?v=<?=$cssVersion?>"><script src="./app.js?v=<?=$jsVersion?>" defer></script></head>
 <body><header><div class="wrap row"><a href="./" class="logo" aria-label="Full Skills"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#fff" d="M72 27Q72 22 82 22H98V85Q98 97 84 97H77V40H74Z"/><circle fill="white" cx="85" cy="10" r="8"/><path fill="#dfb851" d="M2 86Q35 69 55 32L46 30 67 16 74 40 64 36Q42 74 2 86M9 98V92Q9 86 15 86H25V98Z"/><path fill="#bc902c" d="M29 98V82L46 69V98Z"/><path fill="#95772e" d="M50 98V64L65 44H72V98Z"/></svg><b>FULL<br>SKILLS</b></a>
 <a class="admin" href="./admin.php"><svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v3"/></svg>Administración</a></div></header><main class="wrap">
 <?php }
