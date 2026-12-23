@@ -1,21 +1,25 @@
 # Full Skills · Análisis organizacional
 
-El proyecto incluye PHP 8.4 con PDO, MySQL 8.4 y las ocho hojas en forms.json. No necesitas Excel ni Python para ejecutar el sitio.
+Usa PHP 8.2 o superior con PDO MySQL y sesiones, MySQL 8 o MariaDB 10.6+ y un navegador con JavaScript. El formulario incluye las ocho hojas en forms.json. No hace falta instalar Docker, Python ni Excel.
 
-## Desarrollo local
+## MAMP en macOS
 
-Con Docker Compose v2, Bash y OpenSSL, desde la raíz del proyecto ejecuta
+1. Coloca el proyecto en `/Applications/MAMP/htdocs/formulario_fullskills/`. El archivo index.php debe estar directamente en esa carpeta.
+2. En MAMP selecciona PHP 8.2 o superior e inicia los servidores.
+3. Abre http://localhost:8888/formulario_fullskills/ en la misma Mac. Sustituye 8888 por el puerto de Apache si lo cambiaste.
+4. La primera vez se muestra el instalador. El puerto MySQL predeterminado es 8889. Deja vacía la contraseña MySQL si sigue siendo root. Elige una contraseña propia de administración y pulsa Instalar Full Skills.
 
-```sh
-sh setup.sh
-bash password.sh
-```
+El asistente crea config.php, la base fullskills y las tablas. Solo está disponible desde localhost en la ruta anterior. Con otro directorio, usuario o servidor, sigue la configuración manual de abajo y usa 127.0.0.1 como host para respetar el puerto de MAMP. El panel está en http://localhost:8888/formulario_fullskills/public/admin.php.
 
-El segundo comando define o cambia la contraseña de administración sin mostrarla en pantalla. Usa de 12 a 72 bytes. Hasta definirla, nadie puede entrar al panel. La sesión administrativa expira tras 30 minutos de inactividad. Cinco fallos consecutivos bloquean el acceso durante cinco minutos.
+## cPanel sin terminal
 
-Abre el puerto local 8080. El formulario está en / y el panel en /admin.php. Se necesita JavaScript. El servidor integrado de PHP es para desarrollo. Para producción utiliza HTTPS y PHP-FPM, expón solo public/ y configura copias de seguridad y controles de acceso acordes con los datos de los clientes.
+1. Activa HTTPS y PHP 8.2 o superior con pdo_mysql. Crea una base de datos vacía y un usuario en el Asistente de bases de datos MySQL. Asigna ese usuario a esa base con todos los permisos. Anota los nombres completos con el prefijo de tu cuenta.
+2. En Administrador de archivos extrae el ZIP de distribución en una carpeta dedicada como public_html/formulario_fullskills. También puedes usar la raíz de un dominio vacío. No sobrescribas el .htaccess de un sitio existente. Si lo permite tu hosting, configura la raíz del dominio directamente en la carpeta public del proyecto y deja los demás archivos fuera de la zona pública.
+3. Copia config.example.php como config.php junto a common.php. Edita host (normalmente localhost), port (3306), name, user, password e initial_admin. Esta última es una contraseña nueva de administración de 12 a 72 bytes. Usa una distinta de la de MySQL. En cadenas PHP entre comillas simples escapa los apóstrofos y barras inversas con una barra inversa.
+4. Abre el sitio por HTTPS. La primera visita crea las tablas automáticamente. Entra en Administración y después deja el valor de initial_admin vacío en config.php, como en la plantilla. La contraseña se conserva como hash en la base. Cambiar initial_admin no sustituye una contraseña existente.
+5. No subas config.php de MAMP, .git, .env ni copias de seguridad. Al actualizar conserva el config.php del hosting y respalda la base. Si aparece un error de conexión revisa host, prefijos, permisos y el registro de errores de cPanel.
 
-El instalador genera las claves de MySQL en .env y conserva las tablas existentes. Mantén ese archivo privado y asociado al volumen data. Usa docker compose stop para detener y sh setup.sh para reiniciar. No elimines el volumen si quieres conservar registros.
+La sesión administrativa expira tras 30 minutos de inactividad. Cinco fallos consecutivos bloquean el acceso durante cinco minutos.
 
 ## Uso y comprobación
 

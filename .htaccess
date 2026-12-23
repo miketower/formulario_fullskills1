@@ -1,0 +1,3 @@
+<FilesMatch "(?i)^(\.|config.*|common\.php|password\.php|install\.php|.*\.(sql|sh|py|yaml|md|json)$)">
+    Require all denied
+</FilesMatch>

@@ -4,14 +4,14 @@ $admin=queryDB('SELECT hash,blocked_until > NOW() AS locked FROM admin WHERE id=
 if ($post && isset($_POST['logout'])) {
     $_SESSION=[];
     session_destroy();
-    redirect('/');
+    redirect('./');
 }
 if ($post && isset($_POST['password'])) {
     if ($admin && !$admin['locked'] && is_string($_POST['password']) && password_verify($_POST['password'],$admin['hash'])) {
         queryDB('UPDATE admin SET failed=0, blocked_until=NULL WHERE id=1');
         session_regenerate_id(true);
         $_SESSION=['admin'=>$admin['hash'],'last'=>time()];
-        redirect('/admin.php');
+        redirect('./admin.php');
     }
     if ($admin && !$admin['locked']) {
         queryDB('UPDATE admin SET blocked_until=IF(failed>=4,NOW()+INTERVAL 5 MINUTE,NULL),failed=MOD(failed+1,5) WHERE id=1');
@@ -32,7 +32,7 @@ $_SESSION['last']=time();
 <?php if (isset($_GET['id'])):
 $r=queryDB('SELECT * FROM records WHERE id=?',(int)$_GET['id'])->fetch();
 ?>
-<a class="btn" href="/admin.php">← Todos los registros</a>
+<a class="btn" href="./admin.php">← Todos los registros</a>
 <?php if (!$r) exit('<p>Registro inexistente.</p>');
 $data=json_decode($r['answers'],true);
 $f=$forms[$r['sheet']];

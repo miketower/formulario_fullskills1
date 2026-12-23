@@ -27,15 +27,15 @@ if ($post) {
     queryDB('INSERT INTO records (email,point,sheet,answers) VALUES (?,?,?,?)',$email,trim($point),$id,json_encode($answers,JSON_THROW_ON_ERROR));
     $_SESSION['email']=$email;
     $_SESSION['saved']=trim($point);
-    redirect('/?hoja='.$id.'&guardado=1');
+    redirect('./?hoja='.$id.'&guardado=1');
 }
 page('Análisis organizacional');
 if (isset($_GET['guardado'],$_SESSION['saved'])) {
 ?>
 <div class="panel narrow"><small>FULL SKILLS</small><h1>Registro guardado</h1><p><?=h($_SESSION['saved'])?> · <?=h($form['name'])?></p>
-<a class="primary" href="/?hoja=<?=$id?>">Registrar otro punto →</a> <a class="btn" href="/?nuevo">Finalizar</a></div></main></body></html>
+<a class="primary" href="./?hoja=<?=$id?>">Registrar otro punto →</a> <a class="btn" href="./?nuevo">Finalizar</a></div></main></body></html>
 <?php unset($_SESSION['saved']);exit; }
-if (isset($_GET['nuevo'])) {unset($_SESSION['email']);redirect('/');}
+if (isset($_GET['nuevo'])) {unset($_SESSION['email']);redirect('./');}
 ?>
 <div class="hero row">
 <div><small>FOR HUMAN CAPITAL</small><h1>Análisis organizacional</h1>

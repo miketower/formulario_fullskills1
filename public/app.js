@@ -32,7 +32,7 @@ if (form) {
       return;
     }
     dirty = false;
-    location.href = '/?hoja=' + sheet.value;
+    location.href = './?hoja=' + sheet.value;
   };
   function calculate() {
     const level = form.elements['a[C10]']?.value || '';
